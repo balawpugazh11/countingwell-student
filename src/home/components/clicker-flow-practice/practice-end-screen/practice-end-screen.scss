@@ -1,0 +1,12 @@
+@use '../../../styles/style-variables.scss';
+.practice-end-screen {
+    .header-text {
+        font-size: style-variables.$font-size-36px;
+        font-weight: 700;
+        
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-24px;
+            text-align: center;
+        }
+    }
+}

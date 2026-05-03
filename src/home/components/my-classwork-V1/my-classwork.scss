@@ -1,0 +1,81 @@
+
+@use '../../styles/style-variables.scss';
+.my-classwork {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+
+    .classwork-grid {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 1.5rem;
+        padding: 1rem;
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        box-sizing: border-box;
+
+        @media (min-width: 768px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media (min-width: 1200px) {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        @media (max-width: 576px) {
+            padding: 0.5rem;
+            width: 95%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    }
+
+    .card-wrapper {
+        width: 100%;
+        max-width: 100%;
+        overflow: visible; // Allow some shadow/hover room
+        box-sizing: border-box;
+    }
+
+    .row-max-width {
+        width: 35rem;
+        background: #FFFFFF;
+        box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
+        border-radius: 10px;
+        height: 46px !important;
+    }
+
+    .no-homework-image-size {
+        width: 20rem;
+    }
+
+    .no-homework-text {
+        font-size: style-variables.$font-size-19px;
+        font-weight: 600;
+        color: style-variables.$report-filter-label
+    }
+
+    .answer-status-text {
+        font-size: style-variables.$font-size-20px;
+        font-weight: 500;
+        color: #455B64;
+        cursor: pointer;
+    }
+
+    .completed-tab {
+        background-color: #69C7C1;
+        color: white !important;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+    }
+
+    .not-completed-tab {
+        background-color: #69C7C1;
+        color: white !important;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+    }
+
+}

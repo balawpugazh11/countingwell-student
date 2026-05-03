@@ -1,0 +1,269 @@
+@use '../../../styles/style-variables.scss';
+
+.edit-profile-screen {
+    .image-size {
+        width: 100%;
+        max-width: 900px;
+        height: auto;
+        min-height: 60px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .title {
+        font-size: style-variables.$font-size-28px;
+        font-weight: 700;
+    }
+
+    .divider-image-width {
+        width: 98%;
+        height: 1.5px;
+    }
+
+    .search-icon-width {
+        width: 35px;
+        position: relative;
+        left: 2.5rem;
+
+        @media (max-width: 767px) {
+            left: 1.5rem;
+            width: 28px;
+        }
+    }
+
+    .input-box {
+        width: 100%;
+        max-width: 300px;
+        height: 48px;
+        background: #FFFFFF;
+        box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+        border-radius: 12px;
+        border: none;
+        text-indent: 40px;
+    }
+
+    .header-title-margin-top {
+        margin-top: -4.5rem;
+
+        @media (max-width: 767px) {
+            margin-top: 0;
+            padding-top: 1rem;
+        }
+    }
+
+    .breadcrumb {
+        font-size: style-variables.$font-size-16px;
+        color: style-variables.$sub-text-color;
+        font-weight: 600;
+        position: relative;
+        z-index: 1;
+
+        background: none !important;
+        padding: 0 !important;
+
+        .active {
+            color: #1C1C1C;
+        }
+    }
+
+    .title-1:hover,
+    .title-2:hover,
+    .title-3:hover,
+    .title-4:hover,
+    .home:hover {
+        color: black;
+        font-weight: 800;
+    }
+
+
+    .edit-profile-info {
+        border-radius: 20px;
+        border: 2px solid #BDEBEF;
+        width: 100%;
+        max-width: 900px;
+        min-height: 10rem;
+        margin-top: 1rem;
+
+        @media (max-width: 575px) {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        .profile-info-header {
+            padding: 1rem 1.5rem;
+            background: #BDEBEF;
+            border-radius: 18px 18px 0 0;
+
+            @media (max-width: 575px) {
+                padding: 0.75rem 1rem;
+                border-radius: 10px 10px 0 0;
+            }
+        }
+
+        .info-text {
+            color: #455B64;
+            font-size: style-variables.$font-size-18px;
+            font-weight: 700;
+        }
+
+        .input-field-wrapper {
+            margin-left: 0.7rem;
+            padding: 1rem;
+
+            @media (max-width: 575px) {
+                margin-left: 0;
+                padding: 0.75rem;
+            }
+        }
+
+        .cw-input-label-1 {
+            font-size: style-variables.$font-size-16px;
+            font-weight: 600;
+            color: #455B64;
+        }
+
+        .cw-input-1 {
+            width: 100%;
+            max-width: 80%;
+            height: 3.5rem;
+            background: style-variables.$gray;
+            border: none;
+            font-size: 16px; // prevents iOS zoom
+            padding: 1rem;
+            padding-top: 0.9rem !important;
+            color: style-variables.$app-black !important;
+            border-radius: 60px;
+            font-weight: 600;
+
+            @media (max-width: 991px) {
+                max-width: 100%;
+            }
+
+            @media (max-width: 575px) {
+                height: 3rem;
+                padding: 0.75rem 1.25rem;
+            }
+        }
+
+        .cw-input-wrapper {
+            width: 76% !important;
+            height: 3.5rem;
+            border: none;
+            font-size: style-variables.$font-size-22px;
+            padding: 1rem;
+            padding-top: 0.6rem !important;
+            color: style-variables.$app-black !important;
+            background: #F6F7F5;
+            border-radius: 60px;
+            position: relative;
+            margin-left: 12.5px;
+
+            @media (max-width: 991px) {
+                width: 100% !important;
+                margin-left: 0;
+            }
+
+            @media (max-width: 575px) {
+                height: 3rem;
+                margin-left: 0;
+                width: 100% !important;
+            }
+        }
+
+        .cw-input-1-for-mobileNumber {
+            // width: 70%;
+            // height: 3.5rem;
+            background: style-variables.$gray;
+            border: none;
+            font-size: style-variables.$font-size-18px;
+            // padding: 1rem;
+            // padding-top: 0.9rem !important;
+            color: style-variables.$app-black !important;
+            // background: #F6F7F5;
+            border-radius: 60px;
+            position: relative;
+            font-weight: 600;
+            margin-left: 10px;
+
+            @media (max-width: 575px) {
+                font-size: 1rem;
+                margin-left: 5px;
+            }
+        }
+
+        .disabled {
+            color: #455B6480 !important;
+        }
+
+        .info-icon-size {
+            width: 1.5rem;
+            margin-left: 15px;
+        }
+
+        .mobile-number-change-text {
+            font-size: style-variables.$font-size-14px;
+            font-weight: 600;
+            color: #455B64;
+        }
+
+        .country-code {
+            min-width: 3.2rem !important;
+            font-size: style-variables.$font-size-18px;
+            font-weight: 600;
+            // color: rgba(69, 91, 100, 0.5);
+
+            @media (max-width: 575px) {
+                font-size: 1rem;
+                min-width: 2.5rem !important;
+            }
+        }
+
+
+        .country-code-separator {
+            height: 2.5rem;
+            margin-top: -0.1rem;
+            // margin-left: 0.5rem;
+        }
+
+        .place-holder-text {
+            font-size: style-variables.$font-size-15px;
+            font-weight: 400;
+            width: 80%;
+            height: 3.5rem;
+            background: style-variables.$gray;
+            border: none;
+            padding: 1rem;
+            color: style-variables.$app-black !important;
+            border-radius: 60px;
+            position: relative;
+
+            @media (max-width: 991px) {
+                width: 100%;
+            }
+
+            @media (max-width: 575px) {
+                height: 3rem;
+                padding: 0.75rem 1.25rem;
+            }
+        }
+
+        .school-code {
+            font-size: style-variables.$font-size-12px;
+            font-weight: 500;
+            color: #455B64;
+        }
+
+        .city-margin-top {
+            margin-top: 2.5rem;
+
+            @media (max-width: 575px) {
+                margin-top: 1.5rem;
+            }
+        }
+    }
+
+
+
+
+
+}

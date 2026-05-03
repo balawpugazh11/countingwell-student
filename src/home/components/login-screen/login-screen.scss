@@ -1,0 +1,1300 @@
+@use '../../styles/style-variables.scss';
+@use '../../styles/shared-ui.scss';
+
+.login-screen {
+    padding: 0 !important;
+    background: linear-gradient(135deg, #F8FAFC 0%, #EFF6FF 100%);
+    overflow-x: hidden;
+
+    .login-screen-shell {
+        width: 100%;
+        max-width: 1200px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8rem;
+        padding: 4rem 2rem;
+        position: relative;
+        z-index: 1;
+
+        @media (max-width: 991px) {
+            flex-direction: column;
+            justify-content: center;
+            padding: 8rem 1.5rem 7rem;
+            gap: 3rem;
+        }
+    }
+
+    .logo-container {
+        flex: 0 1 450px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+
+        @media (max-width: 991px) {
+            flex: none;
+            width: 100%;
+            max-width: 32rem;
+        }
+    }
+
+    .coutingwell-logo {
+        width: 100%;
+        max-width: 28rem;
+        margin-bottom: 2rem;
+        object-fit: contain;
+    }
+
+    .female-workout-image {
+        width: 100%;
+        max-width: 34rem;
+        height: auto;
+        object-fit: contain;
+        margin-top: 1rem;
+    }
+
+    .master-maths-text {
+        color: #416D6E;
+        font-size: 1.4rem;
+        font-weight: 600;
+        margin-top: 1.5rem;
+    }
+
+    .master-maths-sub-text {
+        font-weight: 800;
+        font-size: 2rem;
+        color: #416D6E;
+        margin-top: 0.25rem;
+    }
+
+    .cw-card {
+        @extend .cw-card-base;
+        flex: 0 0 28.5rem;
+        min-height: 37rem;
+        border-radius: 12px;
+        background: #FFFFFF;
+        box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.05);
+
+        @media (max-width: 991px) {
+            flex: none;
+            width: min(100%, 28.5rem);
+        }
+
+        .cw-card-body {
+            padding: 20px 20px 20px 20px;
+        }
+
+        .login-title {
+            font-size: style-variables.$font-size-20px !important;
+            font-weight: 700 !important;
+        }
+
+        .user-nickname {
+            font-size: style-variables.$font-size-18px;
+            font-weight: 600;
+        }
+
+        .cw-input-label-1 {
+            font-size: style-variables.$font-size-15px !important;
+            font-weight: 500 !important;
+        }
+
+        .country-code {
+            min-width: 3.2rem !important;
+            font-size: style-variables.$font-size-18px !important;
+            font-weight: 600 !important;
+        }
+
+        .country-code-down-arrow {
+            width: 1.5rem;
+            margin-top: -0.4rem;
+            margin-left: 0.4rem;
+        }
+
+        .country-code-down-arrow-margin {
+            margin-left: -0.5rem !important;
+        }
+
+
+
+
+        .country-code-separator {
+            height: 3.2rem;
+            margin-top: -0.6rem;
+            margin-left: 0.5rem;
+        }
+
+
+        .cw-input-1 {
+            border: none !important;
+            outline: none;
+            font-size: style-variables.$font-size-18px !important;
+            font-weight: 600 !important;
+            background: none;
+            margin-left: 10px;
+        }
+
+
+        .cw-input-1::placeholder {
+            /* Chrome, Firefox, Opera, Safari 10.1+ */
+            color: #b2aeab;
+            opacity: 1;
+            font-weight: 600;
+            /* Firefox */
+        }
+
+        .cw-input-1:focus {
+            outline: none;
+        }
+
+        .custom-toast {
+            position: absolute;
+            top: 5.8rem;
+            left: 2.5rem;
+        }
+
+        .custom-toast-for-new-passcode {
+            position: absolute;
+            top: 5.8rem;
+            left: 4.555rem;
+        }
+
+
+        .pass-code {
+            position: relative;
+
+            .passcode-boxes {
+                margin-left: -0.7rem;
+
+                input {
+                    height: 3.2rem;
+                    width: 4.3rem;
+                    font-size: style-variables.$font-size-18px !important;
+                    text-align: center;
+                    background: #F6F7F5;
+                    // border: 1px solid #C4C4C4;
+                    box-sizing: border-box;
+                    // border-radius: 5px;
+                    margin: 12px;
+                    border: 1px solid rgba(69, 91, 100, 0.5);
+                    border-radius: 10px;
+
+                }
+
+                input[type="number"]::-webkit-inner-spin-button,
+                input[type="number"]::-webkit-outer-spin-button {
+                    -webkit-appearance: none;
+                    appearance: none;
+                    margin: 0;
+                    /* Optional: You can also adjust the margin if needed */
+                }
+
+            }
+
+            .forgot-passcode {
+                margin-left: 0rem !important;
+                font-size: style-variables.$font-size-14px !important;
+                color: #11BFD7;
+                font-weight: 400 !important;
+            }
+
+        }
+
+        .resend-otp {
+            font-size: style-variables.$font-size-14px;
+            font-weight: 500;
+        }
+
+
+        .login-button {
+            width: 13.75rem;
+            height: 3rem;
+            background: linear-gradient(90deg, #06C5D9 0%, #60D590 100%);
+            box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+            border-radius: 30px;
+            margin-bottom: 30px;
+            margin-top: 1rem;
+            padding-top: 0.6rem;
+            font-size: style-variables.$font-size-18px;
+            font-weight: 600;
+            color: white
+        }
+
+        .login-button-disabled {
+            background: #DFDFDF !important;
+            color: #9D9D9D !important;
+        }
+
+        .invalid-mobilenumber {
+            font-size: style-variables.$font-size-14px;
+            color: red;
+        }
+
+
+        .invalid {
+            border: 1px solid style-variables.$red !important;
+        }
+
+
+        .verify-button {
+            background: #DFDFDF !important;
+            color: #9D9D9D !important;
+            padding-top: 0.6rem;
+            margin-top: 4rem;
+        }
+
+        .verify-button-enabled {
+            background: linear-gradient(90deg, #06C5D9 0%, #60D590 100%);
+            color: white;
+            padding-top: 0.6rem;
+            margin-top: 4rem;
+        }
+
+        .send-otp-disabled {
+            background: #DFDFDF !important;
+            color: #9D9D9D !important;
+            padding-top: 0.6rem;
+            margin-top: 13rem;
+        }
+
+        .send-otp-button-enabled {
+            background: linear-gradient(90deg, #06C5D9 0%, #60D590 100%);
+            color: white;
+            padding-top: 0.6rem;
+            margin-top: 13rem;
+        }
+
+        .enter-passcode {
+            font-size: style-variables.$font-size-13px;
+            color: #455B64;
+            margin-left: 0.9rem;
+        }
+
+        .confirm-button {
+            background: #DFDFDF;
+            color: #9D9D9D;
+            padding-top: 0.6rem;
+            margin-top: 2rem;
+            font-size: style-variables.$font-size-19px;
+            font-weight: 600;
+        }
+    }
+
+    .disabled-text {
+        font-size: style-variables.$font-size-19px;
+        font-weight: 700;
+        color: #7D7D7D;
+    }
+
+    .selected-type {
+        font-size: style-variables.$font-size-19px;
+        font-weight: 700;
+        border-bottom: 5px solid #05C5D9;
+    }
+
+    .container-height {
+        min-height: 100vh;
+        position: relative;
+    }
+
+    .header-abs-div {
+        position: absolute;
+        top: -1rem;
+        left: 0;
+        right: 0;
+    }
+
+    .footer-abs-div {
+        position: absolute;
+        bottom: 0.1rem;
+        left: 0;
+        right: 0;
+    }
+
+    .login-header {
+        width: 100% !important;
+        height: 8rem;
+        object-fit: cover;
+    }
+
+    .login-footer {
+        width: 100% !important;
+        height: 7rem;
+        object-fit: cover;
+
+        .login-title {
+            font-size: style-variables.$font-size-20px !important;
+            font-weight: 700 !important;
+        }
+
+        .user-nickname {
+            font-size: style-variables.$font-size-18px;
+            font-weight: 600;
+        }
+
+        .cw-input-label-1 {
+            font-size: style-variables.$font-size-15px !important;
+            font-weight: 500 !important;
+        }
+
+        .country-code {
+            min-width: 3.2rem !important;
+            font-size: style-variables.$font-size-18px !important;
+            font-weight: 600 !important;
+        }
+
+        .country-code-down-arrow {
+            width: 1.5rem;
+            margin-top: -0.4rem;
+            margin-left: 0.4rem;
+        }
+
+        .country-code-down-arrow-margin {
+            margin-left: -0.5rem !important;
+        }
+
+
+
+
+        .country-code-separator {
+            height: 3.2rem;
+            margin-top: -0.6rem;
+            margin-left: 0.5rem;
+        }
+
+
+        .cw-input-1 {
+            border: none !important;
+            outline: none;
+            font-size: style-variables.$font-size-18px !important;
+            font-weight: 600 !important;
+            background: none;
+            margin-left: 10px;
+        }
+
+
+        .cw-input-1::placeholder {
+            /* Chrome, Firefox, Opera, Safari 10.1+ */
+            color: #b2aeab;
+            opacity: 1;
+            font-weight: 600;
+            /* Firefox */
+        }
+
+        .cw-input-1:focus {
+            outline: none;
+        }
+
+        .custom-toast {
+            position: absolute;
+            top: 5.8rem;
+            left: 2.5rem;
+        }
+
+        .custom-toast-for-new-passcode {
+            position: absolute;
+            top: 5.8rem;
+            left: 4.555rem;
+        }
+
+
+        .pass-code {
+            position: relative;
+
+            .passcode-boxes {
+                margin-left: -0.7rem;
+
+                input {
+                    height: 3.2rem;
+                    width: 4.3rem;
+                    font-size: style-variables.$font-size-18px !important;
+                    text-align: center;
+                    background: #F6F7F5;
+                    // border: 1px solid #C4C4C4;
+                    box-sizing: border-box;
+                    // border-radius: 5px;
+                    margin: 12px;
+                    border: 1px solid rgba(69, 91, 100, 0.5);
+                    border-radius: 10px;
+
+                }
+
+                input[type="number"]::-webkit-inner-spin-button,
+                input[type="number"]::-webkit-outer-spin-button {
+                    -webkit-appearance: none;
+                    appearance: none;
+                    margin: 0;
+                    /* Optional: You can also adjust the margin if needed */
+                }
+
+            }
+
+            .forgot-passcode {
+                margin-left: 0rem !important;
+                font-size: style-variables.$font-size-14px !important;
+                color: #11BFD7;
+                font-weight: 400 !important;
+            }
+
+        }
+
+        .resend-otp {
+            font-size: style-variables.$font-size-14px;
+            font-weight: 500;
+        }
+
+
+        .login-button {
+            width: 13.75rem;
+            height: 3rem;
+            background: linear-gradient(90deg, #06C5D9 0%, #60D590 100%);
+            box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+            border-radius: 30px;
+            margin-bottom: 30px;
+            margin-top: 1rem;
+            padding-top: 0.6rem;
+            font-size: style-variables.$font-size-18px;
+            font-weight: 600;
+            color: white
+        }
+
+        .login-button-disabled {
+            background: #DFDFDF !important;
+            color: #9D9D9D !important;
+        }
+
+        .invalid-mobilenumber {
+            font-size: style-variables.$font-size-14px;
+            color: red;
+        }
+
+
+        .invalid {
+            border: 1px solid style-variables.$red !important;
+        }
+
+
+        .verify-button {
+            background: #DFDFDF !important;
+            color: #9D9D9D !important;
+            padding-top: 0.6rem;
+            margin-top: 4rem;
+        }
+
+        .verify-button-enabled {
+            background: linear-gradient(90deg, #06C5D9 0%, #60D590 100%);
+            color: white;
+            padding-top: 0.6rem;
+            margin-top: 4rem;
+        }
+
+        .send-otp-disabled {
+            background: #DFDFDF !important;
+            color: #9D9D9D !important;
+            padding-top: 0.6rem;
+            margin-top: 13rem;
+        }
+
+        .send-otp-button-enabled {
+            background: linear-gradient(90deg, #06C5D9 0%, #60D590 100%);
+            color: white;
+            padding-top: 0.6rem;
+            margin-top: 13rem;
+        }
+
+        .enter-passcode {
+            font-size: style-variables.$font-size-13px;
+            color: #455B64;
+            margin-left: 0.9rem;
+        }
+
+        .confirm-button {
+            background: #DFDFDF;
+            color: #9D9D9D;
+            padding-top: 0.6rem;
+            margin-top: 2rem;
+            font-size: style-variables.$font-size-19px;
+            font-weight: 600;
+        }
+
+        .confirm-button-enabled {
+            background: linear-gradient(90deg, #06C5D9 0%, #60D590 100%);
+            color: white;
+        }
+
+        .login-with-otp {
+            width: 13.75rem;
+            height: 3rem;
+            box-shadow: 7px 8px 8px rgba(0, 0, 0, 0.25);
+            border-radius: 30px;
+            border: 2px solid transparent;
+            position: relative;
+            padding-top: 0.6rem;
+            display: inline-block;
+            font-size: style-variables.$font-size-18px;
+            font-weight: 600;
+            color: #69C7C1;
+            margin-top: 0.5rem;
+        }
+
+        .login-with-otp-disabled {
+            background: #DFDFDF;
+            color: #9D9D9D;
+            border: none !important;
+            // background: none !important;
+        }
+
+        .login-with-otp-disabled::before {
+            background: none !important;
+        }
+
+
+
+
+        .login-with-otp::before {
+            content: "";
+            width: 13.75rem;
+            height: 3rem;
+            position: absolute;
+            inset: 0;
+            border-radius: 30px;
+
+
+            padding: 2px;
+            /* control the border thickness */
+            background: linear-gradient(90deg, #06C5D9 0%, #60D590 100%);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+        }
+
+        .register-coutingwell {
+            margin-top: 2rem;
+
+            .new-to-countingwell {
+                font-size: style-variables.$font-size-15px;
+                font-weight: 500;
+            }
+
+            .register {
+                font-size: style-variables.$font-size-16px;
+                font-weight: 600;
+                color: #85CB9E;
+            }
+        }
+
+        .abs-div {
+            position: absolute;
+            z-index: 99999;
+            top: 65px;
+            left: -0.5px;
+            width: 100%;
+        }
+
+
+
+
+        .country-code-drop-down {
+            width: 23rem;
+            height: 410px;
+            min-height: 120px;
+            // overflow-y: scroll;
+            background: white;
+            border-radius: 5px;
+            border: 1px solid #d7d8d6;
+            position: relative;
+
+            .country-header-div {
+                position: absolute;
+                top: 0;
+                //  z-index: 9999;
+
+
+                .country-header-img {
+                    width: 23rem;
+                    height: 14rem;
+                    // height: 10rem;
+                }
+            }
+
+            .country-footer-div {
+                position: absolute;
+                bottom: 0;
+                //  z-index: 9999;
+
+
+                .country-header-img {
+                    width: 23rem;
+                    // height: 1rem;
+                    // height: 10rem;
+                }
+            }
+
+            .country-close-icon {
+                position: absolute;
+                z-index: 99999;
+                top: 0.6rem;
+                right: 0.8rem;
+
+                .close-icon {
+                    width: 1.5rem;
+                }
+            }
+
+            .select-country {
+                position: absolute;
+                top: 1.8rem;
+                left: 1.5rem;
+                font-size: style-variables.$font-size-17px;
+                font-weight: 700;
+            }
+
+            .country-search-div {
+                position: absolute;
+                z-index: 9999996;
+                top: 5rem;
+
+                .country-search {
+                    width: 25px;
+                    margin-left: 2rem;
+                    // margin-top: -0.2rem;
+                    margin-top: -1.7rem;
+                }
+
+            }
+
+
+            .search {
+                position: sticky;
+                top: 3rem;
+                z-index: 999999;
+                left: 30px;
+                width: 90%;
+                margin-top: 3.3rem;
+
+                input {
+                    background: #F6F7F5;
+                    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+                    border-radius: 30px;
+                    min-height: 3rem;
+                    // background: #F6F7F5;
+                    border: 1px solid #F6F7F5;
+                    // border-radius: 50px;
+                    font-size: style-variables.$font-size-14px;
+                    width: -webkit-fill-available;
+                    text-indent: 35px;
+                    margin-left: 1rem;
+                }
+
+
+
+                input:focus {
+                    background: #F6F7F5;
+                    border: 1px solid #F6F7F5;
+                }
+
+                label {
+                    margin: 0 !important;
+                    font-size: 14px;
+                }
+
+            }
+
+            .dropdown-scroll {
+                overflow-y: auto;
+                max-height: 15.625rem;
+                min-height: 7.5rem;
+            }
+
+            .dropdown-list {
+                .country-name {
+                    font-size: style-variables.$font-size-15px;
+                }
+
+                .country-name:hover {
+                    font-weight: 700;
+                }
+            }
+
+
+            .no-data {
+                label {
+                    font-size: 14px;
+                }
+            }
+
+        }
+
+
+
+    }
+
+    .back-arrow {
+        width: 1.2rem;
+    }
+
+    .edit-icon-for-login {
+        width: 1.5rem !important;
+        // padding: 0.5rem;
+    }
+
+    .custom-toast-for-invalid-otp {
+        position: absolute;
+        right: 5rem;
+    }
+
+
+    .forgot-passcode-container {
+
+        .forgot-passcode-edit-icon {
+            position: absolute;
+            right: 1.5rem;
+            top: 1.3rem;
+        }
+
+        .custom-toast-for-forgot-passcode {
+            position: absolute;
+            right: 17rem;
+        }
+
+
+
+        .custom-toast-for-passcode-not-match {
+            position: absolute;
+            right: 19rem;
+            bottom: 10rem;
+        }
+
+
+    }
+
+    .custom-toast-for-invalid-passcode {
+        position: absolute;
+        right: 4rem;
+    }
+
+
+
+}
+
+@media only screen and (max-width: 1199px) {
+    .login-screen {
+        .login-screen-shell {
+            gap: 3rem;
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+
+        .container-height {
+            align-items: flex-start !important;
+        }
+
+        .logo-container {
+            flex-basis: 20rem;
+        }
+
+        .coutingwell-logo {
+            width: min(100%, 22rem);
+        }
+
+        .female-workout-image {
+            height: auto;
+            width: min(100%, 15rem);
+        }
+    }
+}
+
+@media only screen and (max-width: 991px) {
+    .login-screen {
+        .login-screen-shell {
+            flex-direction: column;
+            gap: 2rem;
+            padding-top: 7rem;
+            padding-bottom: 6rem;
+        }
+
+        .logo-container,
+        .login-card-wrapper {
+            width: 100%;
+            max-width: 32rem;
+        }
+
+        .logo-container {
+            order: 1;
+        }
+
+        .login-card-wrapper {
+            order: 2;
+        }
+
+        .master-maths-text {
+            text-align: center;
+        }
+
+        .footer-abs-div,
+        .header-abs-div {
+            pointer-events: none;
+        }
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .login-screen {
+        .login-screen-shell {
+            padding: 5.5rem 0.75rem 4.5rem;
+        }
+
+        .login-header {
+            height: 4.5rem;
+        }
+
+        .login-footer {
+            height: 3.75rem;
+        }
+
+        .coutingwell-logo {
+            width: min(100%, 16rem);
+        }
+
+        .female-workout-image {
+            width: min(100%, 11rem);
+        }
+
+        .master-maths-text {
+            font-size: style-variables.$font-size-18px;
+        }
+
+        .cw-card {
+            min-height: auto;
+            border-radius: 1rem;
+
+            .cw-card-body {
+                padding: 1.25rem 1rem 1.5rem;
+            }
+
+            .login-title-row {
+                align-items: center;
+            }
+
+            .login-back-col {
+                max-width: 2rem;
+                padding-right: 0;
+            }
+
+            .selected-type,
+            .disabled-text {
+                font-size: style-variables.$font-size-16px;
+            }
+
+            .login-type-toggle {
+                gap: 1rem;
+                flex-wrap: wrap;
+            }
+
+            .pass-code {
+                .passcode-boxes {
+                    margin-left: 0;
+                    display: flex;
+                    justify-content: center;
+                    flex-wrap: wrap;
+                    gap: 0.6rem;
+
+                    input {
+                        width: calc(25% - 0.6rem);
+                        min-width: 3.4rem;
+                        max-width: 4rem;
+                        margin: 0;
+                    }
+                }
+            }
+
+            .country-code {
+                min-width: 2.7rem !important;
+                font-size: style-variables.$font-size-16px !important;
+            }
+
+            .country-code-down-arrow {
+                width: 1.1rem;
+            }
+
+            .country-code-separator {
+                height: 2.6rem;
+                margin-top: -0.1rem;
+            }
+
+            .cw-input-1 {
+                width: calc(100% - 7.5rem);
+                min-width: 0;
+                margin-left: 0.5rem;
+                font-size: style-variables.$font-size-16px !important;
+            }
+
+            .login-button,
+            .login-with-otp,
+            .login-with-otp::before {
+                width: 100%;
+            }
+
+            .verify-button,
+            .verify-button-enabled {
+                margin-top: 2.5rem;
+            }
+
+            .send-otp-disabled,
+            .send-otp-button-enabled {
+                margin-top: 3rem;
+            }
+
+            .country-code-drop-down {
+                width: min(100vw - 1.5rem, 23rem);
+
+                .country-header-div .country-header-img,
+                .country-footer-div .country-header-img {
+                    width: 100%;
+                }
+            }
+
+            .custom-toast,
+            .custom-toast-for-new-passcode,
+            .custom-toast-for-invalid-otp {
+                position: static;
+                margin-top: 0.75rem;
+            }
+        }
+
+        .custom-toast-for-invalid-otp,
+        .custom-toast-for-invalid-passcode {
+            position: static;
+            margin-top: 0.75rem;
+        }
+
+        .forgot-passcode-container {
+            .forgot-passcode-edit-icon,
+            .custom-toast-for-forgot-passcode,
+            .custom-toast-for-passcode-not-match {
+                position: static;
+                margin-top: 0.75rem;
+            }
+        }
+    }
+}
+
+/* ─── All Mobile Phones (≤ 575 px) ─── */
+@media only screen and (max-width: 575px) {
+    .login-screen {
+
+        /* Tighten the shell so nothing bleeds out, increase top padding to definitively push logo below the header graphic for a professional gap */
+        .login-screen-shell {
+            padding: 8rem 1rem 3rem;
+            gap: 1.5rem;
+            box-sizing: border-box;
+            width: 100%;
+        }
+
+        /* Shrink decorative header / footer on tiny screens */
+        .login-header {
+            height: 3.8rem;
+        }
+
+        .login-footer {
+            height: 3rem;
+        }
+
+        .female-workout-image {
+            display: none;
+        }
+
+        .logo-container {
+            flex-basis: auto !important;
+            width: 100%;
+        }
+
+        .coutingwell-logo {
+            width: 15rem;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto 0.5rem;
+            object-fit: contain;
+        }
+
+        .master-maths-text {
+            font-size: style-variables.$font-size-17px;
+        }
+
+        /* Make the card take full viewport width */
+        .logo-container,
+        .login-card-wrapper {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .cw-card {
+            width: 100%;
+            border-radius: 1rem;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+
+            .cw-card-body {
+                padding: 1.5rem 1.25rem;
+            }
+
+            /* Login type tabs */
+            .login-type-toggle {
+                display: flex;
+                justify-content: center;
+                gap: 2rem;
+                padding-bottom: 0.5rem;
+            }
+
+            .selected-type,
+            .disabled-text {
+                font-size: style-variables.$font-size-16px;
+            }
+
+            /* Mobile number input row */
+            .cw-input {
+                display: flex;
+                align-items: center;
+                flex-wrap: nowrap;
+                position: relative;
+                padding-bottom: 0.2rem;
+            }
+
+            .country-code {
+                min-width: unset !important;
+                font-size: style-variables.$font-size-16px !important;
+                flex-shrink: 0;
+            }
+
+            .country-code-down-arrow {
+                width: 1.2rem;
+                flex-shrink: 0;
+                margin-left: 0.3rem;
+            }
+
+            .country-code-separator {
+                height: 2rem;
+                margin-top: 0;
+                margin-left: 0.5rem;
+                flex-shrink: 0;
+            }
+
+            .cw-input-1 {
+                flex: 1 1 0;
+                min-width: 0;
+                width: auto;
+                font-size: style-variables.$font-size-16px !important;
+                margin-left: 0.5rem;
+            }
+
+            .cw-input-label-1 {
+                font-size: style-variables.$font-size-14px !important;
+                margin-bottom: 0.5rem !important;
+                display: block;
+            }
+
+            /* Passcode / OTP boxes — larger touch targets */
+            .pass-code {
+                .passcode-boxes {
+                    margin-left: 0;
+                    display: flex;
+                    justify-content: space-between;
+                    gap: 0.75rem;
+
+                    input {
+                        flex: 1 1 0;
+                        width: auto;
+                        min-width: 0;
+                        max-width: none;
+                        height: 3.5rem;
+                        font-size: style-variables.$font-size-20px !important;
+                        margin: 0;
+                        border-radius: 0.5rem;
+                    }
+                }
+
+                .forgot-passcode {
+                    font-size: style-variables.$font-size-14px !important;
+                    margin-top: 0.75rem;
+                    display: block;
+                    text-align: right;
+                }
+            }
+
+            /* Full-width action buttons */
+            .login-button,
+            .login-with-otp,
+            .login-with-otp::before {
+                width: 100%;
+                height: 3.2rem;
+                font-size: style-variables.$font-size-16px;
+                margin-bottom: 1rem;
+                border-radius: 30px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding-top: 0;
+            }
+
+            .login-button-disabled {
+                margin-bottom: 1rem;
+            }
+
+            .verify-button,
+            .verify-button-enabled {
+                margin-top: 2rem;
+            }
+
+            /* Fix the oversized top-margin for Send OTP button on mobile */
+            .send-otp-disabled,
+            .send-otp-button-enabled {
+                margin-top: 2rem;
+            }
+
+            .confirm-button {
+                margin-top: 1.5rem;
+            }
+
+            /* Toast messages */
+            .custom-toast,
+            .custom-toast-for-new-passcode,
+            .custom-toast-for-invalid-otp {
+                position: static;
+                margin-top: 0.75rem;
+                text-align: center;
+                width: 100%;
+            }
+
+            /* Country code dropdown - Fully responsive and professional overlay inside the wrapper */
+            .abs-div {
+                top: 3.5rem;
+                width: 100%;
+                left: 0;
+            }
+
+            .country-code-drop-down {
+                width: 100%;
+                left: 0;
+                height: 350px;
+                border: 1px solid #E2E8F0;
+                box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+                border-radius: 12px;
+                flex-direction: column;
+                display: flex;
+                overflow: hidden;
+
+                .country-header-div,
+                .country-footer-div {
+                    width: 100%;
+                    position: relative;
+                    .country-header-img {
+                        width: 100%;
+                        height: 3.5rem;
+                        object-fit: cover;
+                    }
+                }
+
+                .country-close-icon {
+                    top: 0.8rem;
+                    right: 0.8rem;
+                    z-index: 10;
+                }
+
+                .select-country {
+                    top: 1rem;
+                    left: 1rem;
+                    font-size: style-variables.$font-size-16px;
+                    z-index: 10;
+                    color: white; 
+                }
+
+                .country-search-div {
+                    display: none; /* Hide fixed search icon to make it cleaner */
+                }
+
+                .search {
+                    position: relative;
+                    top: auto;
+                    left: auto;
+                    width: 100%;
+                    margin-top: 0;
+                    padding: 0.75rem;
+                    box-sizing: border-box;
+
+                    input {
+                        width: 100%;
+                        margin-left: 0;
+                        height: 2.75rem;
+                        min-height: 2.75rem;
+                        text-indent: 1rem; 
+                        border-radius: 8px;
+                        background: #F1F5F9;
+                        border: 1px solid #E2E8F0;
+                    }
+
+                    input:focus {
+                        border-color: #06C5D9;
+                        background: white;
+                    }
+                }
+
+                .dropdown-scroll {
+                    flex: 1;
+                    height: auto;
+                    max-height: none;
+                    min-height: 0;
+                    padding: 0 0.5rem;
+                }
+                
+                .dropdown-list {
+                    padding: 0.75rem 0.5rem !important;
+                    border-bottom: 1px solid #F1F5F9;
+                    .country-name {
+                        font-size: style-variables.$font-size-14px;
+                    }
+                }
+            }
+
+            /* Register link */
+            .register-coutingwell {
+                margin-top: 1.5rem;
+                margin-bottom: 0.5rem;
+
+                .new-to-countingwell {
+                    font-size: style-variables.$font-size-14px;
+                }
+
+                .register {
+                    font-size: style-variables.$font-size-15px;
+                }
+            }
+        }
+
+        /* Toast overrides outside .cw-card */
+        .custom-toast-for-invalid-otp,
+        .custom-toast-for-invalid-passcode {
+            position: static;
+            margin-top: 0.75rem;
+            text-align: center;
+        }
+
+        .forgot-passcode-container {
+            position: relative;
+            
+            .forgot-passcode-edit-icon {
+                position: absolute;
+                top: 0.6rem;
+                right: 0;
+            }
+
+            .custom-toast-for-forgot-passcode,
+            .custom-toast-for-passcode-not-match {
+                position: static;
+                margin-top: 0.75rem;
+                text-align: center;
+            }
+        }
+    }
+}

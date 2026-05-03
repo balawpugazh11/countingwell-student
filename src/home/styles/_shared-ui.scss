@@ -1,0 +1,85 @@
+@use './style-variables.scss';
+
+// ─── SHARED UI COMPONENTS ──────────────────────────────────────────────────────
+// This file contains shared styles for common UI patterns to prevent duplication
+// and reduce Sass compiler memory usage.
+
+// 1. BREADCRUMBS
+%breadcrumb-base {
+    font-size: style-variables.$font-size-16px;
+    color: style-variables.$sub-text-color;
+    font-weight: 600;
+    position: relative;
+    z-index: 1;
+    background: none !important;
+    padding: 0 !important;
+
+    .active {
+        color: #1C1C1C;
+    }
+
+    // Common hover effects for breadcrumb links
+    .title-1:hover,
+    .title-2:hover,
+    .title-3:hover,
+    .title-4:hover,
+    .home:hover {
+        color: black;
+        font-weight: 800;
+    }
+}
+
+.breadcrumb {
+    @extend %breadcrumb-base;
+}
+
+// 2. HEADERS & TEXT
+.header-text {
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.screen-title {
+    font-size: style-variables.$font-size-29px;
+    font-weight: bold;
+    color: #1C1C1C;
+
+    @media (max-width: 768px) {
+        font-size: style-variables.$font-size-22px;
+    }
+}
+
+// 3. ICONS
+.back-icon {
+    width: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.filter-icon-new-size {
+    width: 1.5rem;
+    margin-top: 0.3rem;
+}
+
+.search-icon-size {
+    width: 1.3rem;
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
+}
+
+// 4. COMMON CARDS (Base Styles)
+.cw-card-base {
+    border-radius: 12px;
+    background: #FFFFFF;
+    box-shadow: 0px 4px 4px 0px rgba(194, 194, 194, 0.25);
+    position: relative;
+}
+
+.heading-wrapper {
+    @extend .cw-card-base;
+    background: #81E4EE;
+    width: 98% !important;
+    margin-left: 0.5rem;
+}

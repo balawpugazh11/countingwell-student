@@ -1,0 +1,14 @@
+@use "../../../styles/style-variables.scss";
+
+.help {
+  .title {
+    color: #000000;
+    font-size: style-variables.$font-size-22px;
+    padding: 10px 50px 40px 50px;
+  }
+
+  .light {
+    background-color: #ccf3d9;
+    color: #535353;
+  }
+}

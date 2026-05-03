@@ -1,0 +1,201 @@
+@use '../../../styles/style-variables.scss';
+
+.clicker-assessment-end-screen {
+
+    .breadcrumb {
+        font-size: style-variables.$font-size-16px;
+        color: style-variables.$sub-text-color;
+        font-weight: 600;
+        position: relative;
+        z-index: 1;
+
+        background: transparent !important;
+        padding: 0 !important;
+
+        .active {
+            color: #1C1C1C;
+        }
+    }
+
+    .title-1:hover,
+    .title-2:hover,
+    .title-3:hover,
+    .title-4:hover,
+    .home:hover {
+        color: black;
+        font-weight: 800;
+    }
+
+    .divider-image-width {
+        width: 98%;
+        height: 1.5px;
+    }
+
+    .header-text {
+        font-size: style-variables.$font-size-32px;
+        font-weight: 700;
+        
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-24px;
+            text-align: center;
+        }
+    }
+
+    .image-wrapper {
+        gap: 1rem;
+        @include style-variables.mobile-only {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+
+    .sub-header-text {
+        font-size: style-variables.$font-size-32px;
+        font-weight: 700;
+        
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-24px;
+        }
+    }
+
+    .tick-mark-image-size {
+        width: 2rem;
+    }
+
+    .percentage-text-symblol {
+        font-size: style-variables.$font-size-26px;
+        margin-left: 4rem;
+        
+        @include style-variables.mobile-only {
+            margin-left: 1rem;
+        }
+    }
+
+    .student-count-image {
+        width: 2rem;
+    }
+
+    .question-wrapper {
+        padding: 3rem;
+        padding-bottom: 0 !important;
+        padding-top: 0.3rem !important;
+        
+        @include style-variables.mobile-only {
+            padding: 1rem;
+        }
+    }
+
+    .question-divider-image-width {
+        max-width: 100%;
+        object-fit: contain;
+        height: 0.35rem;
+      }
+
+    .question-number-text {
+        font-size: style-variables.$font-size-32px;
+        font-weight: 600;
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-20px;
+        }
+    }
+
+    .correct-count-text {
+        font-size: style-variables.$font-size-32px;
+        font-weight: 700;
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-20px;
+        }
+    }
+
+    .divider {
+        font-size: style-variables.$font-size-32px;
+        font-weight: 700;
+        color: darkcyan;
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-20px;
+        }
+    }
+
+    .question-number-circle {
+        width: 5rem;
+        height: 30px;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        border-radius: 50px;
+        margin-right: 0.5rem;
+        padding: 1.5rem 2.8rem;
+        margin-top: 0.2rem;
+        background-color: #007bff;
+        color: white;
+        
+        @include style-variables.mobile-only {
+            width: 3.5rem;
+            height: 25px;
+            padding: 1rem 1.5rem;
+        }
+    }
+
+    .question-number {
+        font-size: style-variables.$font-size-32px;
+        font-weight: 500;
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-20px;
+        }
+    }
+
+    .column-max-width {
+        max-width: 25%;
+        margin-right: 1rem;
+        
+        @include style-variables.mobile-only {
+            max-width: 100%;
+            margin-right: 0;
+            margin-bottom: 1rem;
+        }
+    }
+
+    .sub-column-width {
+        max-width: 10%;
+        @include style-variables.mobile-only {
+            max-width: 100%;
+        }
+    }
+
+    .second-column-wrapper {
+        margin-left: 9.5rem;
+        
+        @include style-variables.mobile-only {
+            margin-left: 0;
+        }
+    }
+
+   
+
+    .right-border {
+        border-right: 1px solid lightgray;
+        padding-right: 2.2rem;
+        
+        @include style-variables.mobile-only {
+            border-right: none;
+            border-bottom: 1px solid lightgray;
+            padding-right: 0;
+            padding-bottom: 1rem;
+        }
+    }
+
+    .info-wrapper {
+        margin-bottom: 1rem;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid lightgray;
+    }
+
+
+    .second-wraper {
+        margin-left: 10rem;
+        @include style-variables.mobile-only {
+            margin-left: 0;
+        }
+    }
+
+}

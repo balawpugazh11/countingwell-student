@@ -1,0 +1,194 @@
+@use '../../styles/style-variables.scss';
+
+.my-profile {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+
+    .breadcrumb {
+        font-size: 0.95rem;
+        color: #718096;
+        font-weight: 600;
+        margin-bottom: 2rem;
+        display: flex;
+        gap: 0.5rem;
+
+        .active {
+            color: #2D3748;
+        }
+    }
+
+    .profile-header-section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+        margin-bottom: 3rem;
+
+        .profile-circle {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background-color: #F7FAFC;
+            border: 4px solid white;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            position: relative;
+            
+            @media (max-width: 768px) {
+                width: 120px;
+                height: 120px;
+            }
+        }
+
+        .std-image {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .edit-icon {
+            position: absolute;
+            right: 0;
+            bottom: 5px;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: #6B52C8;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 10px rgba(107, 82, 200, 0.3);
+            cursor: pointer;
+            transition: transform 0.2s;
+
+            // Extended tap area for 44px minimum
+            &::after {
+                content: '';
+                position: absolute;
+                inset: -4px;
+            }
+
+            &:hover {
+                transform: scale(1.1);
+            }
+
+            .pen-edit-icon {
+                width: 1.1rem;
+                height: 1.1rem;
+            }
+        }
+    }
+
+    .profile-sections-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+        gap: 2rem;
+        width: 100%;
+
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+    }
+
+    .profile-info {
+        background: white;
+        border-radius: 20px;
+        border: 1px solid #E2E8F0;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+        overflow: hidden;
+        height: fit-content;
+
+        .profile-info-header {
+            padding: 1.25rem 1.5rem;
+            background: #F8FAFC;
+            border-bottom: 1px solid #E2E8F0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            .info-text {
+                color: #2D3748;
+                font-size: 1.1rem;
+                font-weight: 800;
+            }
+
+            .info-edit-icon {
+                width: 1.1rem;
+                cursor: pointer;
+                opacity: 0.6;
+                // Extend tap area to ~44px minimum
+                padding: 0.75rem;
+                margin: -0.75rem;
+                &:hover { opacity: 1; }
+            }
+        }
+    }
+
+    .field-wrapper {
+        padding: 1.25rem 1.5rem;
+        border-bottom: 1px solid #EDF2F7;
+        transition: background 0.2s;
+
+        &:last-child {
+            border-bottom: none;
+        }
+
+        .field-name {
+            color: #718096;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.025em;
+            margin-bottom: 0.25rem;
+        }
+
+        .field-value {
+            color: #1A202C;
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        .school-code {
+            font-size: 0.8rem;
+            color: #6B52C8;
+            font-weight: 700;
+            margin-top: 0.25rem;
+        }
+    }
+
+    .delete-wrapper {
+        margin-top: 2rem;
+        padding: 1.5rem;
+        background: #FFF5F5;
+        border: 1px solid #FED7D7;
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        cursor: pointer;
+        transition: all 0.2s;
+
+        &:hover {
+            background: #FEB2B2;
+            .field-value { color: white; }
+        }
+
+        &:active {
+            background: #FEB2B2;
+            .field-value { color: white; }
+        }
+
+        .delete-image {
+            width: 1.25rem;
+        }
+
+        .field-value {
+            color: #C53030;
+            font-size: 1rem;
+            font-weight: 700;
+        }
+    }
+}

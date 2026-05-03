@@ -1,0 +1,50 @@
+@use '../../../styles/style-variables.scss';
+
+.cw-custom-modal-for-image-preview {
+    margin: auto !important;
+    margin-top: 12rem !important;
+    // width: 100% !important;
+    min-height: 10rem !important;
+
+
+    .modal-content {
+        // width: 100% !important;
+        min-height: 15rem;
+    }
+
+    .image-icon-wrapper {
+        position: absolute;
+        top: 0.5rem;
+        right: 0.5rem;
+    }
+
+    .theme-close-icon {
+        width: 1.5rem;
+    }
+
+    .image-size-for-preview {
+        max-width: 100% !important;
+        height: 18rem !important;
+        object-fit: contain !important;
+    }
+
+    .play-again-button-wrapper {
+        background: #dfe3e7;
+        width: 100%;
+        padding: 0.5rem;
+        border-radius: 10px;
+        // border-top-left-radius: 0px !important;
+        // border-top-right-radius: 0px !important;
+    }
+
+    .reload-image-size {
+        width: 1.5rem;
+    }
+
+    .play-again-text {
+        font-size: style-variables.$font-size-18px;
+        font-weight: 500;
+    }
+
+
+}

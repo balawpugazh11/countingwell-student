@@ -1,0 +1,165 @@
+@use '../../../../styles/style-variables.scss';
+
+.home-chapter-card {
+    width: 100%;
+    height: 11.5rem;
+    border-radius: 20px;
+    padding: 1.5rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(0, 0, 0, 0.02);
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    @media (max-width: 768px) {
+        width: 100%;
+        height: auto;
+        min-height: 5rem;
+        flex-direction: row;
+        align-items: center;
+        padding: 1rem 1.25rem;
+        border-radius: 16px;
+    }
+
+    .chapter-card-main-content {
+        flex: 1;
+        @media (max-width: 768px) {
+            margin-right: 1.5rem;
+        }
+    }
+
+    .chapter-image-size {
+        width: 4.5rem;
+        height: 4.5rem;
+        object-fit: contain;
+        flex-shrink: 0;
+        background: rgba(255, 255, 255, 0.4);
+        backdrop-filter: blur(8px);
+        padding: 0.6rem;
+        border-radius: 14px;
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+
+        @media (max-width: 768px) {
+            width: 2.5rem;
+            height: 2.5rem;
+            padding: 0.4rem;
+        }
+    }
+
+    /* Recommended CSS for Desktop (min-width: 992px) */
+    @media (min-width: 992px) {
+        .chapter-title-container {
+            .mr-2 {
+                width: 64px !important;
+                height: 64px !important;
+                margin-right: 16px !important;
+                background: rgba(255, 255, 255, 0.4);
+                backdrop-filter: blur(8px);
+                border-radius: 14px;
+                border: 1px solid rgba(255, 255, 255, 0.5);
+                display: flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            }
+
+            img.chapter-image-size {
+                width: 60% !important;
+                height: 60% !important;
+                padding: 0 !important;
+                background: transparent !important;
+                backdrop-filter: none !important;
+                border: none !important;
+                box-shadow: none !important;
+                object-fit: contain;
+            }
+        }
+    }
+
+    &:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        border-color: rgba(0, 0, 0, 0.05);
+
+        .chapter-image-size {
+            transform: scale(1.1) rotate(-5deg);
+            background: rgba(255, 255, 255, 0.7);
+        }
+
+        .blue-arrow-icon-size {
+            transform: translateX(5px) scale(1.1);
+            filter: drop-shadow(0 0 8px rgba(33, 184, 199, 0.4));
+        }
+    }
+
+    .chapter-title {
+        font-size: 1.2rem;
+        font-weight: 800;
+        color: #1a202c;
+        line-height: 1.4;
+        margin-left: 0.5rem;
+        @media (max-width: 768px) {
+            font-size: 1rem;
+        }
+    }
+
+    .chapter-progress-wrapper {
+        flex-wrap: wrap;
+        @media (max-width: 768px) {
+            margin-top: 0.25rem !important;
+        }
+    }
+
+    .chapter-progress-bar {
+        width: 100%;
+        max-width: 15rem;
+        height: 10px;
+        background-color: rgba(255, 255, 255, 0.5);
+        border: 1px solid rgba(0,0,0,0.03);
+        border-radius: 12px;
+        overflow: hidden;
+
+        .chapter-inner-progress {
+            background: linear-gradient(90deg, #4C95F3 0%, #21B8C7 100%) !important;
+            height: 100%;
+            border-radius: 12px;
+        }
+    }
+
+    .progress-value {
+        font-size: 0.85rem;
+        font-weight: 700;
+        color: #4A5568;
+    }
+
+    .lock-icon-size {
+        width: 1.8rem;
+        @media (max-width: 768px) {
+            width: 1.5rem;
+        }
+    }
+
+    .blue-arrow-icon-size {
+        width: 3rem;
+        align-self: flex-end;
+        margin-top: auto;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+
+        @media (max-width: 768px) {
+            margin-top: 0;
+            align-self: center;
+            flex-shrink: 0;
+            width: 2.2rem;
+        }
+    }
+}

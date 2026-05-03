@@ -1,0 +1,106 @@
+@use '../../styles/style-variables.scss';
+
+.standard-homework-experience {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 1rem 0;
+    min-height: 100vh;
+    background-color: #F8FAFC;
+
+    @media (max-width: 768px) {
+        padding: 0.5rem 0;
+    }
+
+    .margin-for-concept-list {
+        width: 100%;
+        max-width: 1000px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        
+        @media (max-width: 768px) {
+            margin: 1rem auto;
+            padding: 0 0.5rem;
+        }
+    }
+
+    .question-container {
+        width: 100%;
+        max-width: 960px;
+        margin: 2rem auto;
+        padding: 2.5rem;
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        border: 1px solid rgba(226, 232, 240, 0.8);
+        animation: slideUp 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+
+        @media (max-width: 768px) {
+            margin: 1rem auto;
+            padding: 1.25rem 1rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+        }
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.standard-classwork-learning-experience {
+    width: 100%;
+    
+    .breadcrumb-container {
+        padding: 1.25rem 2.5rem;
+        background: #FFFFFF;
+        border-bottom: 1px solid #EDF2F7;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+
+        @media (max-width: 768px) {
+            padding: 1rem;
+        }
+    }
+
+    .breadcrumb {
+        font-size: 0.95rem;
+        color: #718096;
+        font-weight: 600;
+        margin-bottom: 0;
+        background: transparent !important;
+        padding: 0 !important;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        align-items: center;
+
+        span, a {
+            color: #718096;
+            text-decoration: none;
+            transition: color 0.2s ease;
+
+            &:hover {
+                color: #2D3748;
+            }
+        }
+
+        .active {
+            color: #1A202C;
+            font-weight: 700;
+        }
+
+        .separator {
+            margin: 0 0.25rem;
+            color: #CBD5E0;
+            font-weight: 400;
+        }
+    }
+}

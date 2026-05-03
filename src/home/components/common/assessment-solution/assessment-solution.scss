@@ -1,0 +1,52 @@
+@use '../../../styles/style-variables.scss';
+
+.assessment-solution {
+    .arrow-size {
+        width: 1.5rem;
+        vertical-align: middle;
+        margin-left: 0.5rem;
+    }
+
+    .view-solution-button {
+        @include style-variables.toggle-button;
+    }
+
+    .solution-container {
+        margin-top: 1.5rem;
+        padding: 0 0.5rem;
+
+        @include style-variables.mobile-only {
+            margin-top: 1rem;
+            padding: 0;
+        }
+    }
+
+    .approach-container {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .question-description {
+        background: #fff;
+        padding: 1rem;
+        border-radius: 12px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+
+        @include style-variables.mobile-only {
+            padding: 0.8rem;
+        }
+    }
+
+    .steps {
+        font-size: style-variables.$font-size-19px;
+        font-weight: 600;
+        display: block;
+        margin-bottom: 0.5rem;
+
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-17px;
+        }
+    }
+}
+

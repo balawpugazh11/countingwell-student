@@ -1,0 +1,179 @@
+@use '../../../../styles/style-variables.scss';
+
+.case-study-start-screen {
+    
+    .title {
+        font-size: style-variables.$font-size-28px;
+        font-weight: 700;
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-22px;
+            text-align: center;
+        }
+    }
+
+    .image-size {
+        width: 900px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .description-wrapper {
+        max-height: 30rem;
+        overflow-y: auto;
+        padding-right: 5px;
+    }
+
+    .bulb-image {
+        width: 2rem;
+    }
+
+    .info-text {
+        font-size: style-variables.$font-size-17px;
+        font-weight: 600;
+    }
+
+    .case-study-title {
+        font-size: style-variables.$font-size-20px;
+        font-weight: 600;
+    }
+
+    .case-study-description {
+        font-size: style-variables.$font-size-16px;
+        font-weight: 500;
+    }
+
+    .question-number-circle {
+        width: 2.8rem;
+        height: 2.8rem;
+        border-radius: 50px;
+        border: 1.5px solid #878787;
+    }
+
+    .question-number {
+        color: #878787;
+        font-size: style-variables.$font-size-24px;
+        font-weight: 500;
+    }
+
+    .case-study-info-footer {
+
+        position: fixed;
+        width: 100% !important;
+        margin-left: 0 !important;
+        bottom: 0;
+        right: 0;
+        background: white;
+        box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+
+        .footer-image-size {
+            width: 100%;
+            height: 5rem;
+            object-fit: cover;
+            
+            @include style-variables.mobile-only {
+                display: none; // Remove decorative image on small screens to save space
+            }
+        }
+
+
+        .button-wrapper {
+            position: relative;
+            top: 28px;
+            z-index: 1000;
+            right: 3.6rem;
+            
+            @include style-variables.mobile-only {
+                position: static;
+                display: flex;
+                justify-content: center;
+                padding: 1rem;
+            }
+        }
+
+        .next-button {
+            background: #6B52C8;
+            border: 2px solid #6B52C8;
+            box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+            border-radius: 30px;
+            color: white;
+            padding: 0.5rem 2rem;
+            min-width: 10rem;
+            font-size: style-variables.$font-size-20px;
+            font-weight: 700;
+            height: 3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+
+    }
+
+
+
+    .sub-header-text {
+        font-size: style-variables.$font-size-20px;
+        font-weight: 500;
+        color: #353535;
+    }
+
+    .choose-complexity {
+        font-size: style-variables.$font-size-20px;
+        font-weight: 500;
+        color: #455B64;
+    }
+
+    .qustion-wrapper {
+        padding-top: 24px;
+    }
+
+    .complexity {
+        font-size: style-variables.$font-size-18px;
+        font-weight: 400;
+        color: #455B64;
+        cursor: pointer;
+    }
+
+    .header-for-practice-question {
+        margin-top: -4rem;
+        @include style-variables.mobile-only {
+            margin-top: 0;
+        }
+    }
+
+    .breadcrumb {
+        font-size: style-variables.$font-size-16px;
+        color: style-variables.$sub-text-color;
+        font-weight: 600;
+
+        background: transparent !important;
+        padding: 0 !important;
+
+        .active {
+            color: #1C1C1C;
+        }
+    }
+
+    .title-1:hover,
+    .home:hover {
+        color: black;
+        font-weight: 800;
+    }
+
+    .chapter-icon {
+        width: 2.5rem;
+    }
+
+    .chapter-title {
+        font-size: style-variables.$font-size-26px;
+        font-weight: 700;
+        font-family: 'Mont';
+    }
+
+    .divider-image-width {
+        width: 98%;
+        height: 1.5px;
+    }
+
+}

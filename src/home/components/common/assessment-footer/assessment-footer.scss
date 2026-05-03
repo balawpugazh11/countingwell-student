@@ -1,0 +1,124 @@
+@use '../../../styles/style-variables.scss';
+
+.assessment-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: white;
+    padding: 1rem 2rem;
+    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    box-sizing: border-box;
+    height: auto;
+    min-height: 5rem;
+    border-top: 1px solid rgba(17, 15, 36, 0.08);
+
+    @media (max-width: 768px) {
+        padding: 0.75rem 1rem;
+        justify-content: center;
+    }
+
+    .footer-image-size {
+        display: none; // Removing legacy decoration that causes layout issues
+    }
+
+    .button-wrapper, 
+    .button-wrapper-for-finish, 
+    .button-wrapper-for-read-only {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+        width: 100%;
+        max-width: 72rem;
+        margin: 0 auto;
+        justify-content: flex-end;
+
+        @media (max-width: 768px) {
+            justify-content: stretch;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+    }
+
+    .back-button, .finish-button, .next-button, .next-button-2 {
+        border-radius: 50px;
+        font-weight: 700;
+        font-size: 1.1rem;
+        padding: 0.75rem 2.5rem;
+        transition: all 0.2s ease;
+        cursor: pointer;
+        border: none;
+        box-shadow: 0 4px 12px rgba(107, 82, 200, 0.2);
+        white-space: nowrap;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 3rem;
+        box-sizing: border-box;
+
+        @media (max-width: 768px) {
+            padding: 0.6rem 1.5rem;
+            font-size: 0.95rem;
+            flex: 1;
+            max-width: none;
+            width: 100%;
+        }
+
+        &:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(107, 82, 200, 0.3);
+        }
+
+        &:active {
+            transform: translateY(0);
+        }
+    }
+
+    .next-button, .next-button-2 {
+        background: #6B52C8;
+        color: white;
+    }
+
+    .back-button, .finish-button {
+        background: white;
+        border: 2px solid #6B52C8;
+        color: #6B52C8;
+    }
+
+    .timer-wrapper {
+        display: flex;
+        align-items: center;
+        margin-left: 1rem;
+        
+        @media (max-width: 768px) {
+            margin-left: 0;
+            width: 100%;
+            justify-content: center;
+        }
+    }
+
+    .timer-placement {
+        display: flex;
+        align-items: center;
+    }
+
+    .value {
+        font-weight: 800;
+        font-size: 1rem;
+        color: #6B52C8;
+    }
+}
+
+/* Spacer for the footer */
+.assessment-footer-spacer {
+    height: 6rem;
+    width: 100%;
+    
+    @media (max-width: 768px) {
+        height: 7rem;
+    }
+}

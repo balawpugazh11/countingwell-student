@@ -1,0 +1,114 @@
+@use '../../../styles/style-variables.scss';
+
+.clicker-assessment-leaderboard {
+    $blue-bg: #003478;
+    $gold-border: #D4AF37;
+    $white-text: #ffffff;
+    width: 100%;
+    box-sizing: border-box;
+
+    .score-board {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        padding: 5px;
+        background-color: $blue-bg;
+        border-radius: 15px;
+    }
+
+    .no-leaderboard-text {
+        color: white;
+        font-size: style-variables.$font-size-30px;
+        font-weight: 700;
+        padding: 4rem;
+        
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-22px;
+            padding: 2rem;
+            text-align: center;
+        }
+    }
+
+    .score-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 95%;
+        color: $white-text;
+        border: 3px solid $gold-border;
+        padding: 10px 20px;
+        margin: 10px 0;
+        border-radius: 30px;
+        position: relative;
+        
+        @include style-variables.mobile-only {
+            width: 100%;
+            padding: 10px;
+            flex-wrap: wrap;
+        }
+    }
+
+    .rank {
+        margin-right: 20px;
+        font-weight: bold;
+    }
+
+    .rank-wrapper {
+        color: $white-text;
+        border: 3px solid $gold-border;
+        padding: 10px 20px;
+        margin: 10px 0;
+        border-radius: 30px;
+        font-size: style-variables.$font-size-30px;
+        font-weight: 600;
+        max-width: 8rem;
+
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-20px;
+            padding: 5px 15px;
+            max-width: 100%;
+        }
+    }
+
+    .name {
+        flex-grow: 1;
+        font-size: style-variables.$font-size-30px;
+        text-align: start;
+        font-weight: 600;
+        margin-left: 10px;
+        
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-18px;
+            width: 100%;
+            margin-left: 0;
+            text-align: center;
+        }
+    }
+
+    .correct-question-count {
+        font-size: style-variables.$font-size-30px;
+        text-align: center;
+        font-weight: 600;
+        margin-right: 30px;
+        
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-18px;
+            margin-right: 0;
+            width: 50%;
+        }
+    }
+
+    .score {
+        margin-left: 20px;
+        font-size: style-variables.$font-size-30px;
+        font-weight: bold;
+        
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-18px;
+            margin-left: 0;
+            width: 50%;
+            text-align: right;
+        }
+    }
+}

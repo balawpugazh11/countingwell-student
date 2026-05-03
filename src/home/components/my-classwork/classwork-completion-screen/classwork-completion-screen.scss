@@ -1,0 +1,174 @@
+@use '../../../styles/style-variables.scss';
+
+.classwork-completion-screen {
+    .header-image-size {
+        // width: 76rem;
+        width: 100%;
+        height: 5rem;
+    }
+
+    .screen-bg {
+        position: absolute;
+        top: 13rem;
+        height: auto;
+        width: min(50rem, 80vw);
+        right: 0;
+        pointer-events: none;
+        opacity: 0.4;
+
+        @media (max-width: 768px) {
+            display: none;
+        }
+    }
+
+    .footer-image-size {
+        width: calc(100% - var(--cw-sidebar-width, 16rem));
+        height: 5rem;
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        left: var(--cw-sidebar-width, 16rem);
+
+        @media (max-width: 768px) {
+            width: 100%;
+            left: 0;
+        }
+    }
+
+    .learning-gap {
+        font-size: style-variables.$font-size-26px;
+        font-family: "Mont", "Inter", sans-serif;
+        font-style: normal;
+        font-weight: 800;
+    }
+
+    .view-details {
+        font-size: style-variables.$font-size-19px;
+        font-weight: 500;
+        color: #5B99E6;
+    }
+
+    .lets-fill {
+        font-size: style-variables.$font-size-19px;
+        font-weight: 800;
+        color: #263238;
+    }
+
+    .button {
+        border-radius: 30px;
+        background: #DCDCFC;
+        box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+        width: min(280px, 100%);
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 1.5rem;
+        font-size: style-variables.$font-size-19px;
+        font-weight: 600;
+        color: #6B52C8;
+    }
+
+    .workout-image-size {
+        width: 13rem;
+    }
+
+    .success-image-size {
+        width: 10rem;
+    }
+
+    .arrow-size {
+        width: 1.3rem;
+    }
+
+    .chapter-concept-list-card {
+        border: 1px solid #6B52C8;
+        padding: 0.8rem;
+        border-radius: 10px;
+        min-width: min(35rem, 100%);
+    }
+
+    .great-message {
+        font-size: style-variables.$font-size-28px;
+        font-weight: 800;
+        color: #263238;
+    }
+
+    .message {
+        font-size: style-variables.$font-size-19px;
+        font-weight: 600;
+        color: style-variables.$sub-text-color;
+    }
+
+    .featuresItemBullet {
+        width: 8px;
+        height: 8px;
+        border-radius: 10px;
+        background-color: style-variables.$sub-text-color;
+    }
+
+    .chapter-title {
+        font-size: style-variables.$font-size-19px;
+        font-weight: 800;
+        color: #263238;
+    }
+
+    .concept-name {
+        font-size: style-variables.$font-size-18px;
+        font-weight: 500;
+        color: style-variables.$sub-text-color;
+    }
+
+    .moreText {
+        font-size: style-variables.$font-size-15px;
+        font-weight: 500;
+        color: style-variables.$text-black-color;
+    }
+
+    .success-screen {
+        overflow: auto;
+        max-height: 40rem;
+        overflow-x: hidden;
+    }
+
+    // div::-webkit-scrollbar {
+    //     display: none;
+    // }
+
+    .continue-learning {
+        font-size: style-variables.$font-size-15px;
+        font-weight: 500;
+        color: white;
+        background-color: #6B52C8;
+        padding: 0.8rem 2rem;
+        border-radius: 30px;
+        box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+        min-width: 16rem;
+        position: relative;
+        z-index: 1;
+
+    }
+
+    .go-to-home {
+        font-size: style-variables.$font-size-15px;
+        font-weight: 500;
+        color: #6B52C8;
+        // background-color: ;
+        padding: 0.8rem 2rem;
+        border-radius: 30px;
+        background: #FFFFFF;
+        border: 1px solid #6B52C8;
+        box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+        min-width: 15rem;
+        position: relative;
+        z-index: 1;
+
+    }
+
+    .divider-gray-size {
+        width: min(34rem, 100%);
+    }
+
+
+
+}

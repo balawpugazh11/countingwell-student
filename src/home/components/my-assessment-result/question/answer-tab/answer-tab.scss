@@ -1,0 +1,48 @@
+@use '../../../../styles/style-variables.scss';
+.answer-tab {
+    .row-max-width-for-answer {
+        // width: 35rem;
+        background: none !important;
+        // box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
+        // border-radius: 10px;
+        // height: 46px !important;
+    }
+
+    .only-correct-answer-width {
+        width: 17.5rem !important;
+    }
+
+    .only-correct-answer {
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+    }
+
+    .answer-status-text {
+        font-size: style-variables.$font-size-20px;
+        font-weight: 500;
+        color: #455B64;
+        cursor: pointer;
+    }
+
+    .active-tab, .active-my-answer-tab, .in-active-tab {
+        background-color: #6B52C8;
+        color: white !important;
+        border-radius: 50px;
+        padding: 0.5rem 3rem !important;
+        white-space: nowrap;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+
+        @media (max-width: 768px) {
+            padding: 0.5rem 1rem !important;
+            font-size: 0.9rem;
+            width: 100%;
+        }
+    }
+
+    .in-active-tab {
+        background-color: #E0E0E0;
+        color: #A1A1A1 !important;
+    }
+}

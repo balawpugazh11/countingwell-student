@@ -1,0 +1,64 @@
+@use '../../../styles/style-variables.scss';
+
+.time-list {
+    $blue-bg: #003478;
+    $gold-border: #D4AF37;
+    $white-text: #ffffff;
+    width: 100%;
+    box-sizing: border-box;
+
+    .score-board {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        padding: 5px;
+        background-color: $blue-bg;
+        border-radius: 15px;
+    }
+
+    .score-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 95%;
+        color: $white-text;
+        border: 3px solid $gold-border;
+        padding: 10px 20px;
+        margin: 10px 0;
+        border-radius: 30px;
+        position: relative;
+        
+        @include style-variables.mobile-only {
+            padding: 5px 15px;
+            width: 100%;
+        }
+    }
+
+    .rank {
+        margin-right: 20px;
+        font-weight: bold;
+    }
+
+    .name {
+        flex-grow: 1;
+        font-size: style-variables.$font-size-28px;
+        text-align: start;
+        font-weight: 600;
+        
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-18px;
+        }
+    }
+
+    .score {
+        margin-left: 20px;
+        font-size: style-variables.$font-size-26px;
+        font-weight: bold;
+        
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-18px;
+            margin-left: 10px;
+        }
+    }
+}

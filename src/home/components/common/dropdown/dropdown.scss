@@ -1,0 +1,116 @@
+.dropdown{
+    .expand-view{
+        background: #FFFFFF;
+        box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.15);
+        border-radius: 5px;
+        position: absolute;
+        width: 100%;
+        z-index: 9999;
+        padding: 18px;
+        max-height: 15rem;
+        overflow: auto;
+
+        .name{
+            font-size: 13px;
+            padding-top: 8px;
+            cursor: pointer;
+        }
+    }
+
+    .selectable-dropdown{
+        display: flex;
+        align-items: center;
+        text-overflow: ellipsis;
+        position: relative;
+
+        .caret{
+            position: absolute;
+            right: 0;
+            padding-right: 1rem;
+            height: .5rem;
+        }
+        
+        .placeholder{
+            color: #B2AEAB;
+        }
+    }
+
+    .placeholder-selected::placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
+        color: black !important;
+        opacity: 1; /* Firefox */
+      }
+      
+      .placeholder-selected:-ms-input-placeholder { /* Internet Explorer 10-11 */
+        color: black !important;
+      }
+      
+      .placeholder-selected::-ms-input-placeholder { /* Microsoft Edge */
+        color: black !important;
+      }
+
+      .disabled-placeholder::placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
+        color: #8a8a8a !important;
+        opacity: 1; /* Firefox */
+      }
+      
+      .disabled-placeholder:-ms-input-placeholder { /* Internet Explorer 10-11 */
+        color: #8a8a8a !important;
+      }
+      
+      .disabled-placeholder::-ms-input-placeholder { /* Microsoft Edge */
+        color: #8a8a8a !important;
+      }
+
+      .custom-checkbox {
+        border: .6px solid #7D7D7D;
+        border-radius: 2px;
+        width: 17px;
+        height: 17px;
+        background: white;
+        display: inline-block;
+      }
+
+    .tick-mark {
+        position: relative;
+        // display: inline-block;
+        width: 13px;
+        height: 15px
+    }
+    
+    .tick-mark::before {
+        position: absolute;
+        left: 0;
+        top: 50%;
+        height: 50%;
+        width: 2px;
+        background-color: #336699;
+        content: "";
+        transform: translateX(5px) rotate(-45deg);
+        transform-origin: left bottom;
+    }
+    
+    .tick-mark::after {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        height: 2px;
+        width: 100%;
+        background-color: #336699;
+        content: "";
+        transform: translateX(6.2px) rotate(-45deg);
+        transform-origin: left bottom;
+    }
+
+    .checkbox-alignment{
+        display: flex;
+        align-items: center;
+    }
+
+    .chekbox-title{
+        padding-left: 21px;
+        font-size: 13px;
+    }
+    .disabled-text{
+        color: #8a8a8a !important;
+    }
+}

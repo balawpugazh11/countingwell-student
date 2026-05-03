@@ -1,0 +1,142 @@
+
+/** FONTS */
+$font-size-8px: 0.4rem;
+$font-size-10px: 0.6rem;
+$font-size-11px: 0.6875rem;
+$font-size-12px: 0.75rem;
+$font-size-13px: 0.78rem;
+$font-size-14px: 0.84rem;
+$font-size-15px: 0.9375rem;
+$font-size-16px: 1rem;
+$font-size-17px: 1.02rem;
+$font-size-18px: 1.125rem;
+$font-size-19px: 1.1875rem;
+$font-size-20px: 1.25rem;
+$font-size-22px: 1.375rem;
+$font-size-24px: 1.5rem;
+$font-size-26px: 1.625rem;
+$font-size-28px: 1.68rem;
+$font-size-29px: 1.74rem;
+$font-size-30px: 1.92rem;
+$font-size-32px: 2rem;
+$font-size-36px: 2.24rem;
+$font-size-40px : 2.5rem;
+
+
+/** COLORS */
+$white : #FFFFFF;
+$app-black:#1C1C1C;
+$label-black :#263238;
+$green :#87CA9E;
+$gray : #F6F7F5;
+$red :#F56D77;
+$report-gb-color: rgb(245,246,250);
+// $report-filter-label: #7D7D7D;
+$report-filter-label: #404040;
+
+$gray-report-bg: #E5E5E5;
+$green-box: rgba(106, 229, 211, 0.2);
+$yellow-box: rgba(255, 184, 0, 0.2);
+$red-box: rgba(243, 112, 121, 0.2);
+$header-color: #21B8C7;
+$pink :#FEE9ED;
+$dark-red : #D21A3C;
+$light-red :#fff2f1;
+$gray-white: #F5F6FA;
+$dark-gray : #d1d3d5;
+$green-forgot-password:#86cb9f;
+
+
+
+/** SIGN UP LOGIN PAGE */
+$linear-gradiant-cw-card-footer : linear-gradient(90deg, #21B8C7 0%, #87CA9E 100%);
+
+/**  LAYOUT */
+$screen-bg :#FFFFFF;
+$sidebar-bg :#191634;
+
+$sub-text-color : #455B64;
+$text-black-color : #353535;
+
+
+// ─── RESPONSIVE BREAKPOINT SYSTEM ─────────────────────────────────────────────
+// Usage: @include respond-to('md') { ... }
+
+$breakpoint-xs-max: 575.98px;
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+
+@mixin respond-to($bp) {
+  @if $bp == 'sm' { @media (min-width: $breakpoint-sm) { @content; } }
+  @if $bp == 'md' or $bp == 'tablet' { @media (min-width: $breakpoint-md) { @content; } }
+  @if $bp == 'lg' or $bp == 'desktop' { @media (min-width: $breakpoint-lg) { @content; } }
+  @if $bp == 'xl' or $bp == 'wide' { @media (min-width: $breakpoint-xl) { @content; } }
+}
+
+@mixin mobile-only {
+  @media (max-width: 767.98px) { @content; }
+}
+
+@mixin mobile-shell-gutter {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@mixin page-shell-gutter {
+  @include mobile-shell-gutter;
+
+  @include respond-to('sm') {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  @include respond-to('md') {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  @include respond-to('lg') {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  @include respond-to('xl') {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+// Shared Button Styles
+@mixin toggle-button {
+    border-radius: 50px;
+    border: 2px solid #6B52C8;
+    background: #FFF;
+    padding: 0.6rem 1.5rem;
+    width: fit-content;
+    min-width: 15rem;
+    max-width: 100%;
+    text-align: center;
+    font-size: 1.125rem; 
+    font-weight: 500;
+    color: #6B52C8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1.5rem auto;
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+    @include mobile-only {
+        font-size: 0.95rem;
+        min-width: 12rem;
+        padding: 0.5rem 1.2rem;
+        margin: 1rem auto;
+    }
+
+    &:hover {
+        opacity: 0.9;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+}

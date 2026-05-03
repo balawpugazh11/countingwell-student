@@ -1,0 +1,11 @@
+@use '../../../../../../styles/style-variables.scss';
+.learning-header {
+    .image-width {
+        width: 2rem;
+    }
+
+    .title {
+        font-size: style-variables.$font-size-20px;
+        font-weight: 700;
+    }
+}

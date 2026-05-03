@@ -1,0 +1,30 @@
+.geometry-help{
+    background-color: #f5f8fa;
+    .set-height{
+        min-height: 500px;
+    }
+
+    .selected-card{
+      border:1px solid #47a3d0;
+      font-weight: 700;
+    }
+
+    .btn-round{
+    }
+
+    .geometry-help-wrapper{
+      max-height: 45rem;
+      overflow-y: auto;
+      padding-right: 15px;
+      padding-bottom: 2rem;
+    }
+}
+
+#geometry-scroll-1::-webkit-scrollbar {
+  width: 6px;
+  background-color: #F5F5F5;
+}
+
+#geometry-scroll-1::-webkit-scrollbar-thumb {
+  background-color: #999999;
+}

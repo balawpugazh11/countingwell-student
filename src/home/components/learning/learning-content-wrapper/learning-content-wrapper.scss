@@ -1,0 +1,110 @@
+@use '../../../styles/style-variables.scss';
+
+.pagination-container {
+    padding: 1.5rem 0;
+    background: white;
+    border-bottom: 1px solid #EDF2F7;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    .dot-container {
+        max-width: 100%;
+        overflow-x: auto;
+        padding: 0 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        scrollbar-width: none; // Firefox
+
+        @media (max-width: 768px) {
+            justify-content: flex-start;
+        }
+
+        &::-webkit-scrollbar {
+            display: none; // Chrome/Safari
+        }
+
+        .dot-line-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .index-container {
+            width: 2.75rem;
+            height: 2.75rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(5, 197, 217, 0.3);
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            
+            &:hover {
+                transform: scale(1.1);
+            }
+        }
+
+        .small-index-container {
+            width: 1.75rem;
+            height: 1.75rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #E2E8F0;
+            color: #718096;
+            cursor: pointer;
+            transition: all 0.2s ease;
+
+            &:hover {
+                background-color: #CBD5E0;
+                color: #2D3748;
+            }
+        }
+
+        .active-index {
+            color: white;
+            font-weight: 800;
+            font-size: 1.1rem;
+        }
+
+        .inactive-index {
+            color: inherit;
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+
+        .gradient-border-height {
+            width: 2.5rem;
+            height: 4px;
+            background-color: #E2E8F0;
+            border-radius: 2px;
+            margin: 0 0.25rem;
+
+            @media (max-width: 768px) {
+                width: 1.5rem;
+            }
+        }
+    }
+}
+
+// Learning Content specific overrides
+.learning-content-wrapper {
+    background-color: #F8FAFC;
+    min-height: 100vh;
+    
+    .learning-card {
+        background: white;
+        border-radius: 20px;
+        margin-bottom: 2rem;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        padding: 2rem;
+        
+        @media (max-width: 768px) {
+            padding: 1rem;
+            border-radius: 12px;
+        }
+    }
+}

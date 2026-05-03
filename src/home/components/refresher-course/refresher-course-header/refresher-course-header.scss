@@ -1,0 +1,32 @@
+@use '../../../styles/style-variables.scss';
+.header-container-wrapper {
+
+    .breadcrumb-for-classwork {
+        font-size: style-variables.$font-size-16px;
+        color: style-variables.$sub-text-color;
+        font-weight: 600;
+        position: relative;
+        z-index: 1;
+
+        background: transparent !important;
+        padding: 0 !important;
+
+
+    }
+
+
+
+    .title-text {
+        font-size: style-variables.$font-size-28px;
+        font-weight: 700;
+    }
+
+    .sub-title-text {
+        font-size: style-variables.$font-size-20px;
+        font-weight: 600;
+    }
+
+    .header-container-image {
+        width: 99%;
+    }
+}

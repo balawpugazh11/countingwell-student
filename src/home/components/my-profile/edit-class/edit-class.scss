@@ -1,0 +1,132 @@
+@use '../../../styles/style-variables.scss';
+
+.custom-edit-class-popup {
+    font-size: style-variables.$font-size-12px;
+    margin-top: 10rem !important;
+    float: center;
+    max-width: 32.5rem !important;
+
+    @media (max-width: 576px) {
+        max-width: 95vw !important;
+        margin-top: 2rem !important;
+    }
+
+
+    .modal-body {
+        padding: 0 !important;
+    }
+
+    .modal-content {
+        // padding: 1rem;
+        // background: #F8FAFC;
+        box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+        border-radius: 10px;
+        min-height: 19rem !important;
+    }
+
+
+    .challenge-header {
+        width: 100%;
+        height: auto;
+        max-height: 290px;
+        position: absolute;
+        left: 0;
+        top: 0;
+        border-radius: 10px;
+        object-fit: cover;
+    }
+
+    .challenge-footer {
+        width: 100%;
+        height: 70px;
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        border-radius: 10px;
+        z-index: 1;
+    }
+
+    div::-webkit-scrollbar {
+        display: none;
+    }
+
+    .close-icon {
+        width: 28px;
+        float: right;
+        position: relative;
+        top: 0.5rem;
+        right: 0.5rem;
+    }
+
+    .title {
+        padding-top: 1.5rem;
+        padding-left: 2rem;
+        color: #263238;
+        font-size: style-variables.$font-size-18px;
+        font-weight: 700;
+    }
+
+    .active-radio-image {
+        width: 2rem;
+    }
+
+    .class-name {
+        font-size: style-variables.$font-size-18px;
+        font-weight: 700;
+    }
+
+    .edit-class-wrapper {
+        margin-top: 1.5rem;
+    }
+
+
+    .active-button {
+        background: linear-gradient(90deg, #06C5D9 0%, #60D590 100%);
+        box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+        border-radius: 30px;
+        color: white;
+        padding: 0.7rem 0rem;
+        width: 12rem;
+        font-size: style-variables.$font-size-18px;
+        font-weight: 500;
+        margin-top: 1.2rem;
+        position: relative;
+        z-index: 99;
+    }
+
+
+    .save-button-disabled {
+        background: #DFDFDF !important;
+        color: #9D9D9D !important;
+    }
+
+    .warning-card {
+        border-radius: 10px;
+        border: 1px solid #F2F2F2;
+        background: #FBFBFB;
+        padding: 1rem;
+        width: 90%;
+        padding-left: 0.2rem !important;
+    }
+
+    .info-image {
+        width: 2rem;
+    }
+
+    .warning-text {
+       font-size: style-variables.$font-size-13px;
+       font-weight: 600;
+    }
+
+    .otp-verification-text {
+        font-size: style-variables.$font-size-15px;
+        font-weight: 600;
+    }
+
+    .otp-sent-text {
+        font-size: style-variables.$font-size-15px;
+        font-weight: 600;
+    }
+
+
+}

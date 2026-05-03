@@ -1,0 +1,185 @@
+@use '../home/styles/style-variables.scss' as sv;
+
+.layout {
+  --cw-header-height: 4rem;
+  --cw-sidebar-width: 17rem;
+  --cw-sidebar-collapsed-width: 6.5rem;
+
+  min-height: 100vh;
+  background-color: sv.$screen-bg;
+
+  @include sv.respond-to('md') {
+    --cw-header-height: 5rem;
+  }
+
+  .sideBar {
+    position: fixed;
+    z-index: 1001;
+    transition: transform 0.3s ease, width 0.3s ease, box-shadow 0.3s ease;
+    top: var(--cw-header-height);
+    left: 0;
+    width: var(--cw-sidebar-width);
+    height: calc(100vh - var(--cw-header-height));
+    background: #191634;
+    overflow: hidden;
+    transform: translateX(0);
+    box-shadow: 0 0.75rem 2rem rgba(17, 15, 36, 0.15);
+
+    @include sv.mobile-only {
+      width: min(18rem, calc(100vw - 2rem));
+      transform: translateX(calc(-100% - 1rem));
+
+      &.show-mobile-sidebar {
+        transform: translateX(0);
+        box-shadow: 0.75rem 0 2rem rgba(0, 0, 0, 0.35);
+      }
+
+      &.change-side-bar-width {
+        transform: translateX(0) !important;
+        width: 80px !important; // Compact width for collapsed mobile sidebar
+        box-shadow: 0.5rem 0 1.5rem rgba(0, 0, 0, 0.25);
+      }
+    }
+  }
+
+  .change-side-bar-width {
+    width: var(--cw-sidebar-collapsed-width);
+  }
+
+  .sidebar-backdrop {
+    display: none;
+
+    @include sv.mobile-only {
+      display: block;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(2px);
+      z-index: 1000;
+      animation: fadeIn 0.3s ease;
+    }
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  // ── Main content area ────────────────────────────────────────────────────────
+  .main-component {
+    background-color: sv.$screen-bg;
+    min-height: 100vh;
+    overflow-x: hidden;
+    margin-left: 0 !important;
+    padding-top: calc(var(--cw-header-height) + 0.5rem);
+    padding-bottom: 2rem;
+    box-sizing: border-box;
+    width: 100%;
+    transition: margin-left 0.3s ease, width 0.3s ease;
+
+    @include sv.respond-to('md') {
+      margin-left: var(--cw-sidebar-width) !important;
+      width: calc(100% - var(--cw-sidebar-width));
+      padding-top: calc(var(--cw-header-height) + 0.5rem);
+    }
+
+    .main-component-inner {
+      width: 100%;
+      min-width: 0;
+      padding-bottom: 1rem;
+      margin: 0;
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  .change-main-component-margin {
+    @include sv.respond-to('md') {
+      margin-left: var(--cw-sidebar-collapsed-width) !important;
+      width: calc(100% - var(--cw-sidebar-collapsed-width));
+    }
+
+    @include sv.mobile-only {
+      margin-left: 0 !important;
+      width: 100%;
+    }
+  }
+
+  .change-main-component-margin-for-side-bar-hide {
+    margin-left: 0 !important;
+    width: 100%;
+    padding-top: calc(var(--cw-header-height) + 0.5rem);
+  }
+
+  .custom-toast-for-new-passcode {
+    position: fixed;
+    bottom: 2rem;
+    right: 1rem;
+    z-index: 9999;
+    width: auto;
+    max-width: calc(100vw - 2rem);
+
+    @include sv.respond-to('tablet') {
+      right: 2rem;
+    }
+  }
+
+  .toggle-side-bar { display: none; }
+  .show-side-bar   { display: block; }
+
+  .select-subject-screen {
+    margin-left: 0;
+    padding: clamp(1rem, 4vw, 3rem) 0;
+
+    .select-subject-text {
+      font-size: clamp(1.25rem, 1rem + 1vw, 1.625rem);
+      font-weight: 700;
+    }
+
+    .image-size { width: 3rem; }
+
+    .subject-text {
+      font-size: clamp(1rem, 0.9rem + 0.5vw, 1.5625rem);
+      font-weight: 600;
+    }
+
+    .radio-button-wrapper {
+      width: 1.5rem;
+      height: 1.5rem;
+      border-radius: 50%;
+      border: 1px solid darkgray;
+      flex-shrink: 0;
+
+      .radio-selected {
+        width: 1rem;
+        height: 1rem;
+        border-radius: 50%;
+        background-color: darkseagreen;
+      }
+    }
+
+    .subject-card {
+      border: 1px solid darkgray;
+      border-radius: 8px;
+      padding: 1.25rem 1rem;
+      width: 100%;
+      max-width: 100%;
+      min-height: 44px;
+      cursor: pointer;
+      box-sizing: border-box;
+      justify-content: center;
+
+      &:active {
+        transform: scale(0.97);
+        opacity: 0.85;
+        transition: transform 0.1s ease;
+      }
+    }
+
+    .countingwell-logo-size {
+      max-width: 100%;
+      object-fit: contain;
+      height: 10rem;
+    }
+  }
+}

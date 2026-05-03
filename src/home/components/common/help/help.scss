@@ -1,0 +1,17 @@
+@use "../../../styles/style-variables.scss";
+
+.help-wrapper {
+  cursor: pointer;
+  padding: 5px 10px;
+  background-color: #e1f2ff;
+  border-radius: 10px;
+  border: 1px solid #4aa2e7;
+  .title {
+    color: #4aa2e7;
+    font-size: style-variables.$font-size-22px;
+    padding: 10px 50px 40px 50px;
+  }
+}
+
+.help-modal {
+}

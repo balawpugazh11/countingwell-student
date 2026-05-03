@@ -1,0 +1,126 @@
+@use '../../../../styles/style-variables.scss';
+
+.single-select {
+    padding-bottom: 2rem;
+    width: 100%;
+
+    div::-webkit-scrollbar {
+        display: none;
+    }
+
+    .image-size {
+        width: 1.5rem;
+        height: 1.5rem;
+    }
+
+    .correct-answer-bg {
+        background: #F0FFF4;
+        color: #276749;
+        padding: 0.75rem 1.5rem;
+        border-radius: 12px;
+        border: 1px solid #C6F6D5;
+        font-weight: 700;
+        box-shadow: 0 2px 4px rgba(39, 103, 73, 0.05);
+    }
+
+    .incorrect-answer-bg {
+        background: #FFF5F5;
+        color: #C53030;
+        padding: 0.75rem 1.5rem;
+        border-radius: 12px;
+        border: 1px solid #FED7D7;
+        font-weight: 700;
+        box-shadow: 0 2px 4px rgba(197, 48, 48, 0.05);
+    }
+
+    .view-answer-button-for-solution {
+        border-radius: 12px 12px 0 0;
+        background: #EDF2F7;
+        padding: 0.75rem 2.5rem;
+        text-align: center;
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #4A5568;
+        transition: all 0.2s ease;
+
+        &:hover {
+            background: #E2E8F0;
+        }
+
+        @media (max-width: 768px) {
+            padding: 0.6rem 1.5rem;
+            font-size: 0.95rem;
+            flex: 1;
+        }
+    }
+
+    .name-header, .name-header-correct {
+        font-family: 'Mont', 'Inter', sans-serif;
+        font-size: 1.1rem;
+        font-weight: 700;
+        margin-bottom: 0;
+    }
+
+    .row-width-for-solution {
+        width: 100%;
+        background: #FFFFFF;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        border-radius: 16px;
+        padding: 1.5rem;
+        margin-top: 1rem;
+        border: 1px solid #E2E8F0;
+
+        @media (max-width: 768px) {
+            padding: 1rem;
+        }
+    }
+
+    .question-separator {
+        margin: 2rem 0;
+        
+        .question-divider-image-width {
+            width: 100%;
+            height: 2px;
+            opacity: 0.5;
+        }
+
+        .marks-container {
+            border: 2px solid #6B52C8;
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+            background: white;
+            box-shadow: 0 4px 10px rgba(107, 82, 200, 0.15);
+            margin-left: 1rem;
+
+            @media (max-width: 768px) {
+                width: 44px;
+                height: 44px;
+                margin-left: 0.5rem;
+            }
+        }
+
+        .mark-text {
+            font-size: 1.25rem;
+            font-weight: 800;
+
+            @media (max-width: 768px) {
+                font-size: 1rem;
+            }
+        }
+    }
+
+    .solution-tabs-container {
+        gap: 0.5rem;
+        
+        @media (max-width: 768px) {
+            width: 100%;
+            justify-content: space-between;
+        }
+    }
+
+    .solution-answer-border {
+        border-top: 2px solid #E1D9FF;
+        margin-top: -1px;
+    }
+}

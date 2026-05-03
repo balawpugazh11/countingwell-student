@@ -1,0 +1,26 @@
+@use '../../../../../styles/style-variables.scss';
+
+.multi-select {
+    .arrow-size {
+        width: 1.8rem;
+    }
+
+    .expand-icon {
+        width: 1.6rem;
+    }
+
+    .view-answer-button {
+        @include style-variables.toggle-button;
+    }
+    // .view-answer-button {
+    //     border-radius: 10px;
+    //     // border: 2px solid #6B52C8;
+    //     background: #FFF;
+    //     padding: 0.6rem 4rem;
+    //     // width: 15rem;
+    //     text-align: center;
+    //     font-size: $font-size-22px;
+    //     font-weight: 600;
+    //     color: #6B52C8;
+    // }
+}

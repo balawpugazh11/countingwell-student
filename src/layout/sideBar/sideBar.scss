@@ -1,0 +1,252 @@
+@use '../../home/styles/style-variables.scss';
+
+// ─── Design Tokens ────────────────────────────────────────────────────────────
+$sidebar-primary:   #191634;
+$sidebar-surface:   #221f4a;
+$sidebar-accent:    #6B52C8;
+$sidebar-accent-2:  #21B8C7;
+$sidebar-text:      rgba(255, 255, 255, 0.92);
+$sidebar-muted:     rgba(255, 255, 255, 0.5);
+$sidebar-border:    rgba(255, 255, 255, 0.08);
+$sidebar-active-bg: rgba(255, 255, 255, 1);
+$sidebar-hover-bg:  rgba(255, 255, 255, 0.07);
+$sidebar-radius:    1.5rem;
+$sidebar-icon-size: 1.75rem;
+$transition-base:   all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+
+// ─── Side Bar Shell ───────────────────────────────────────────────────────────
+.side-bar {
+    padding-top: 4rem;
+    overflow: hidden;
+
+    .container {
+        background: linear-gradient(180deg, $sidebar-primary 0%, darken($sidebar-primary, 4%) 100%);
+        height: 100%;
+        overflow-y: auto;
+        overflow-x: hidden;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+
+        // ── Elegant thin scrollbar ──
+        scrollbar-width: thin;
+        scrollbar-color: rgba(107, 82, 200, 0.4) transparent;
+
+        &::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        &::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background: rgba(107, 82, 200, 0.45);
+            border-radius: 4px;
+
+            &:hover {
+                background: rgba(107, 82, 200, 0.7);
+            }
+        }
+    }
+
+    // ─── Profile Section ─────────────────────────────────────────────────────
+    .profile-container {
+        padding-top: 5rem;
+        padding-bottom: 1.75rem;
+        margin: 0 1rem;
+        border-bottom: 1px solid $sidebar-border;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    .profile-image-wrapper {
+        display: flex;
+        justify-content: center;
+        position: relative;
+
+        // Glowing ring around avatar
+        &::after {
+            content: '';
+            position: absolute;
+            inset: -3px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, $sidebar-accent 0%, $sidebar-accent-2 100%);
+            z-index: 0;
+            opacity: 0.7;
+        }
+    }
+
+    .profile-image {
+        border-radius: 50%;
+        height: 4.5rem;
+        width: 4.5rem;
+        background: white;
+        overflow: hidden;
+        position: relative;
+        z-index: 1;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    }
+
+    .profile-image-size {
+        height: 4.5rem;
+        width: 4.5rem;
+        object-fit: cover;
+    }
+
+    .profile-title {
+        color: $sidebar-text;
+        font-weight: 700;
+        font-size: style-variables.$font-size-15px;
+        letter-spacing: 0.2px;
+        text-align: center;
+        line-height: 1.4;
+    }
+
+    // ─── Routes Container ─────────────────────────────────────────────────────
+    .routes-container {
+        background-color: style-variables.$screen-bg;
+        margin-left: 1.25rem;
+        text-align: center;
+        border-radius: $sidebar-radius 0 0 $sidebar-radius;
+    }
+
+    .route-title-wrapper {
+        padding-top: 0.5rem;
+        flex: 1;
+    }
+
+    // ─── Individual Route Wrapper ─────────────────────────────────────────────
+    .route-wrapper {
+        padding: 0.65rem 0 0.65rem 0.75rem;
+        background: $sidebar-primary;
+        cursor: pointer;
+        position: relative;
+        transition: $transition-base;
+
+        &:hover:not(.active-route-wrapper) {
+            .route-inner {
+                background: $sidebar-hover-bg;
+                border-radius: $sidebar-radius 0 0 $sidebar-radius;
+            }
+
+            .route-title,
+            .route-sub-title {
+                color: rgba(255, 255, 255, 0.95);
+            }
+
+            .route-icon {
+                transform: scale(1.08);
+                filter: drop-shadow(0 0 6px rgba(107, 82, 200, 0.6));
+            }
+        }
+    }
+
+    // Inner flex row inside each route
+    .route-inner {
+        display: flex;
+        align-items: center;
+        padding: 0.6rem 0.75rem;
+        border-radius: $sidebar-radius 0 0 $sidebar-radius;
+        transition: $transition-base;
+        gap: 0.85rem;
+    }
+
+    .route-icon {
+        width: $sidebar-icon-size;
+        height: $sidebar-icon-size;
+        flex-shrink: 0;
+        transition: $transition-base;
+        filter: brightness(0.9);
+    }
+
+    .route-title {
+        color: $sidebar-muted;
+        font-size: style-variables.$font-size-13px;
+        font-weight: 500;
+        letter-spacing: 0.1px;
+        transition: $transition-base;
+        line-height: 1.3;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .route-sub-title {
+        color: rgba(255, 255, 255, 0.35);
+        font-size: style-variables.$font-size-10px;
+        transition: $transition-base;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    // ─── Active Menu State ────────────────────────────────────────────────────
+    .active-menu {
+        background: style-variables.$screen-bg !important;
+        border-top-left-radius: $sidebar-radius;
+        border-bottom-left-radius: $sidebar-radius;
+        position: relative;
+
+        // Left accent bar inside active card
+        &::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 20%;
+            bottom: 20%;
+            width: 3px;
+            border-radius: 0 2px 2px 0;
+            background: linear-gradient(180deg, $sidebar-accent 0%, $sidebar-accent-2 100%);
+        }
+    }
+
+    .active-route-title {
+        font-weight: 700;
+        color: $sidebar-primary !important;
+        font-size: style-variables.$font-size-14px;
+    }
+
+    .active-route-sub-title {
+        color: rgba(25, 22, 52, 0.6) !important;
+        font-weight: 500;
+    }
+
+    // ─── Corner Radius Connectors ─────────────────────────────────────────────
+    .border-bottom-right-radius {
+        border-bottom-right-radius: 3rem;
+        background: style-variables.$screen-bg;
+        overflow: hidden;
+    }
+
+    .border-top-right-radius {
+        border-top-right-radius: 3rem;
+        background: style-variables.$screen-bg;
+        overflow: hidden;
+    }
+
+    .active-menu-bg {
+        background: $sidebar-primary;
+    }
+
+    // ─── Spacing Helpers ──────────────────────────────────────────────────────
+    .menu-item-padding {
+        padding-top: 2rem;
+    }
+
+    .padding-bottom-for-last-child {
+        padding-bottom: 5rem;
+    }
+
+    // ─── Legacy scrollbar override ────────────────────────────────────────────
+    #scroll-1::-webkit-scrollbar {
+        width: 4px;
+    }
+
+    #scroll-1::-webkit-scrollbar-thumb {
+        background-color: rgba(107, 82, 200, 0.45);
+        border-radius: 4px;
+    }
+}

@@ -1,0 +1,351 @@
+@use "../../../styles/style-variables.scss";
+
+.dropdown-v5 {
+  width: 100%;
+  max-width: 100%;
+  position: relative;
+
+  .dropdown-input {
+    border-radius: 1.875rem;
+    width: 100%;
+    min-height: 3rem;
+    background: white;
+    border: none;
+    font-size: style-variables.$font-size-12px;
+    padding: 1rem;
+    padding-right: 2rem;
+    color: style-variables.$app-black  !important;
+  }
+
+  .disable {
+    color: #c5c2c2 !important;
+  }
+
+  .dropdown-input-mulit-select {
+    border-radius: 1.875rem;
+    width: 100%;
+    background: white;
+    border: none;
+    font-size: style-variables.$font-size-12px;
+    color: style-variables.$app-black  !important;
+    padding-top: 0.5rem;
+    padding-right: 2rem;
+    padding-left: 1rem;
+    padding-bottom: 0.5rem;
+    min-height: 3rem;
+
+    .input {
+      border: none;
+      outline: none;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .input-padding {
+      padding-left: 0.6rem;
+      padding-right: 0.5rem;
+      margin: 0.4rem;
+    }
+
+    .selected-item {
+      font-size: 0.7rem;
+      margin-right: 0.2rem;
+      margin-bottom: 0.2rem;
+      box-shadow: inset 0 0 0 1px rgba(34, 36, 38, 0.15);
+      border-radius: 1rem;
+      padding: 0.2rem 0.8rem 0.2rem 0.8rem;
+      display: inline-block;
+
+      .selected-delete {
+        color: #000;
+        font-weight: bold;
+        padding-left: 0.5rem;
+        font-size: 0.8rem;
+        cursor: pointer;
+      }
+
+      .selected-text {
+        word-break: break-word;
+      }
+    }
+  }
+
+  .dropdown-read-only {
+    background-color: style-variables.$dark-gray;
+  }
+
+  .dropdown-input-border-radius {}
+
+  .dropdown-input-border-radius-mulit-select {
+    border-radius: 1.5rem !important;
+  }
+
+  .caret {
+    position: absolute;
+    top: 0.9rem;
+    right: 12px;
+    width: 1rem;
+    cursor: pointer;
+  }
+
+  .dropdown-input {
+    outline: none;
+  }
+
+  .dropdown-options {
+    background: #ffffff;
+    font-size: style-variables.$font-size-12px;
+    position: absolute;
+    margin-top: 10px;
+    min-width: 100%;
+    max-width: 1000px;
+    width: 100%;
+    z-index: 9999;
+    overflow: hidden;
+    box-shadow: 0px 15px 16px rgba(0, 0, 0, 0.35);
+    border-radius: 1rem;
+
+    .dropdown-options-wrapper {
+      max-height: 15rem;
+      overflow: auto;
+
+      .dropdown-option {
+        //border-top: 1px solid #ecebeb;
+        padding: 0.5rem 0.8rem;
+        cursor: pointer;
+        outline: none;
+        word-break: break-word;
+        font-weight: normal;
+      }
+
+      .dropdown-option:hover {
+        background-color: rgba(0, 0, 0, 0.01);
+      }
+
+      .dropdown-option-active {}
+
+      .no-result {
+        color: #b2aeab;
+      }
+    }
+
+    .dropdown-options-wrapper::-webkit-scrollbar {
+      -webkit-appearance: none;
+      width: 10px;
+      height: 10px;
+    }
+
+    .dropdown-options-wrapper::-webkit-scrollbar-thumb {
+      cursor: pointer;
+      border-radius: 5px;
+      background: rgba(0, 0, 0, 0.25);
+      -webkit-transition: color 0.2s ease;
+      transition: color 0.2s ease;
+    }
+
+    .dropdown-options-wrapper::-webkit-scrollbar-track {
+      background: rgba(0, 0, 0, 0.1);
+      border-radius: 0;
+    }
+  }
+
+  .dropdown-options-show-border-radius {
+    border-radius: 0.5rem;
+  }
+
+  .selectable-dropdown {
+    display: flex;
+    align-items: center;
+    text-overflow: ellipsis;
+
+    .caret {
+      position: absolute;
+      right: 0;
+      padding-right: 1rem;
+      z-index: 999;
+    }
+
+    .caret:hover {
+      cursor: pointer;
+    }
+
+    .placeholder {
+      color: #b2aeab;
+    }
+  }
+
+  .placeholder-selected::placeholder {
+    /* Chrome, Firefox, Opera, Safari 10.1+ */
+    color: black !important;
+    opacity: 1;
+    /* Firefox */
+    text-overflow: ellipsis !important;
+  }
+
+  .placeholder-selected:-ms-input-placeholder {
+    /* Internet Explorer 10-11 */
+    color: black !important;
+    text-overflow: ellipsis !important;
+  }
+
+  .placeholder-selected::-ms-input-placeholder {
+    /* Microsoft Edge */
+    color: black !important;
+    text-overflow: ellipsis !important;
+  }
+
+  .img {
+    max-width: 15px;
+  }
+
+  .inactive-checkbox {
+    min-height: 30px;
+    border: 1px solid black;
+  }
+
+  .inactive-group {
+    background: #f5f5f5;
+  }
+
+  @include style-variables.mobile-only {
+    .dropdown-input,
+    .dropdown-input-mulit-select {
+      padding-right: 2.5rem;
+    }
+
+    .dropdown-options {
+      max-width: calc(100vw - 2rem);
+    }
+  }
+
+  .group {
+    padding: 20px 10px;
+    cursor: pointer;
+
+    .group-header {
+      font-size: 10px;
+      color: #979797;
+    }
+
+    .group-title {
+      font-weight: 600;
+      font-size: 13px;
+      line-height: 160%;
+
+      display: flex;
+      align-items: center;
+      letter-spacing: 0.01em;
+
+      color: #000000;
+    }
+  }
+
+  .skill-heading {
+    font-weight: 800;
+    font-size: 13px;
+  }
+
+  .radio-button {
+    cursor: pointer;
+  }
+
+  .radio-button-text {
+    font-size: 13px;
+  }
+
+  .select  {
+    cursor: pointer;
+    margin-left: 20px;
+    border-radius: 4px 0px 0px 4px;
+  }
+
+  .selected {
+    cursor: pointer;
+    border-radius: 0px 4px 4px 0px;
+    position: relative;
+  }
+
+  .selected-custom-badge {
+    top : -2px;
+  }
+
+  .not-selected {
+    background: #F4FEFF;
+    border: 1px solid #999898;
+    padding: 5px;
+    color: #B8B4B4;
+  }
+
+  .selection-wrapper {
+    position: relative;
+    margin-left: -22px;
+    top: -20px;
+  }
+
+
+  .selected-active {
+    // margin-left: 20px;
+    padding: 5px;
+    background: #21B8C7;
+    border: 1px solid #999898;
+    color: #FFFFFF;
+  }
+
+  .custome-badge {
+    position: absolute;
+    display: table-cell;
+    text-align: center;
+    right: 0;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    background: #1DCFAF;
+    color: white;
+  }
+
+  .custome-badge-for-skill {
+    position: absolute;
+    display: table-cell;
+    text-align: center;
+    right: 0;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    background: #1DCFAF;
+    color: white;
+    margin-right: -10px;
+    margin-top: -15px;
+  }
+
+
+
+  .right-top {
+    margin-right: -10px;
+    margin-top: -10px;
+  }
+
+  .filter-wrapper {
+    .title {
+      font-weight: 600;
+      color: #7d7d7d;
+    }
+
+    .filter-item {
+      cursor: pointer;
+      border: 1px solid gray;
+      border-radius: 4px;
+      padding: 5px 10px;
+      position: relative;
+    }
+
+    .filter-item-active {
+      background-color: #21b8c7;
+      color: white;
+      border: 1px solid #21b8c7;
+    }
+  }
+
+  .img-divider {
+    width: 100%;
+  }
+}

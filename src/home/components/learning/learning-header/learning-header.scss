@@ -1,0 +1,15 @@
+@use '../../../styles/style-variables.scss';
+.learning-header {
+    .image-width {
+        width: 2.5rem;
+    }
+
+    .title {
+        font-size: style-variables.$font-size-28px;
+        font-weight: 700;
+    }
+
+    .bookmark-image-size {
+        width: 2rem;
+    }
+}

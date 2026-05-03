@@ -1,0 +1,138 @@
+@use '../../styles/style-variables.scss';
+
+.chapter-list {
+    // background-color: #F5F6FA;
+    .chapter-list-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 1rem;
+        width: 100%;
+        box-sizing: border-box;
+
+        @media (max-width: 768px) {
+            padding: 0 1rem;
+        }
+    }
+
+    .menu-heading {
+        font-size: clamp(1.5rem, 4vw, 28px) !important;
+        font-weight: 800 !important;
+        color: #1a202c;
+    }
+
+    .sub-heading {
+        font-size: 1.1rem;
+        color: #4a5568;
+        font-weight: 500;
+    }
+
+    .chapter-list-wrapper {
+        display: grid !important;
+        grid-template-columns: repeat(3, 1fr) !important; // Force 3 per row as requested
+        width: 100%;
+        max-width: 1300px;
+        margin: 0 auto;
+        gap: 1.5rem;
+        padding: 1.5rem 0;
+        justify-content: center;
+
+        @media (max-width: 1024px) {
+            grid-template-columns: repeat(3, 1fr) !important;
+            gap: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            grid-template-columns: repeat(1, 1fr) !important;
+            justify-items: center;
+        }
+
+        & > div {
+            width: 100% !important;
+            max-width: 100% !important;
+            margin: 0 !important;
+        }
+    }
+
+    
+
+    .breadcrumb {
+        font-size: style-variables.$font-size-16px;
+        color: style-variables.$sub-text-color;
+        font-weight: 600;
+        position: relative;
+        z-index: 1;
+
+        background: none !important;
+        padding: 0 !important;
+
+        .active {
+            color: #1C1C1C;
+        }
+    }
+
+    .title-1:hover,
+    .title-2:hover,
+    .title-3:hover,
+    .title-4:hover,
+    .home:hover {
+        color: black;
+        font-weight: 800;
+    }
+    
+    .enable {
+        background-color: #e3f1f3 !important;
+        border: 2px solid #1e9eab !important;
+    }
+
+    .locked-bg-colour {
+        background :  #efeff3 !important;
+    }
+
+    .chapter-card-v1 { // Renamed or removed unused styles
+        display: flex;
+        flex-wrap: wrap;
+        background: #FFFFFF;
+        border: 1.5px solid #eeeeee;
+        padding: 1.5rem;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        box-sizing: border-box;
+
+        @include style-variables.mobile-only {
+            padding: 1rem;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .chapter-icon {
+            width: 50px;
+        }
+
+        .chapter-title {
+            font-size: 18px;
+            font-weight: 900;
+        }
+
+        .arrow-gray {
+            width: 12px;
+            margin-right: 15px;
+        }
+
+        .no-chapter {
+            justify-content: center !important;
+            align-items: center !important;
+        }
+
+        .lock-image-size {
+            width: 1.2rem;
+            margin-right: 15px;
+        }
+    }
+
+    .chapter-card-v1:hover {
+        border: 1px solid #21B8C7;
+        background-color: #FAFFFF;
+    }
+}

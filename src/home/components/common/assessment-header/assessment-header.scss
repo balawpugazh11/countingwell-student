@@ -1,0 +1,139 @@
+@use '../../../styles/style-variables.scss';
+
+.assessment-header {
+    height: auto;
+    min-height: 4rem;
+    background-color: #6B52C8;
+    padding: 1rem 2rem;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    box-sizing: border-box;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+    &.has-progress {
+        padding-top: 2rem;
+        
+        @media (max-width: 768px) {
+            padding-top: 1.5rem;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+    }
+
+    @media (max-width: 768px) {
+        padding: 1rem;
+    }
+
+    .chapter-title {
+        color: white;
+        font-size: clamp(1rem, 0.8rem + 1vw, 1.4rem);
+        font-weight: 800;
+        word-break: break-word;
+        flex: 1;
+        margin: 0;
+    }
+
+    .timer-container {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        background: rgba(255, 255, 255, 0.1);
+        padding: 0.5rem 1rem;
+        border-radius: 50px;
+        backdrop-filter: blur(4px);
+
+        .timer-icon {
+            width: 1.5rem;
+            height: 1.5rem;
+        }
+
+        .time-text {
+            color: #FFFFFF;
+            font-size: 1.1rem;
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+        }
+    }
+
+    .progress-container {
+        width: 100%;
+        max-width: 300px;
+        display: flex;
+        align-items: center;
+
+        @media (max-width: 768px) {
+            max-width: 100%;
+        }
+    }
+
+    .progress-bar-wrapper {
+        position: relative;
+        width: 100%;
+        height: 10px;
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.2);
+        margin: 1.5rem 0 0.5rem 0;
+    }
+
+    .progress-status {
+        height: 100%;
+        border-radius: 10px;
+        background: #48BB78;
+        transition: width 0.3s ease-out;
+    }
+
+    .circle-status {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        background: #FFFFFF;
+        border: 4px solid #48BB78;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        z-index: 2;
+    }
+
+    .question-number-text {
+        position: absolute;
+        top: -38px;
+        background: #2D3748;
+        color: white;
+        padding: 4px 10px;
+        border-radius: 6px;
+        font-size: 0.85rem;
+        font-weight: 800;
+        white-space: nowrap;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        z-index: 10;
+        transform: translateX(-50%);
+        max-width: calc(100vw - 2rem);
+        overflow: hidden;
+        text-overflow: ellipsis;
+
+        &.incresed-width {
+            padding: 4px 12px;
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-top: 6px solid #2D3748;
+        }
+    }
+
+    .arrow-for-question-number {
+        display: none; // Replaced with ::after on .question-number-text
+    }
+}

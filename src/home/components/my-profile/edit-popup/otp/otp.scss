@@ -1,0 +1,38 @@
+@use '../../../../styles/style-variables.scss';
+
+.otp-boxes {
+    margin-left: -0.7rem;
+    position: relative;
+    input {
+        height: 3.2rem;
+        width: 4.3rem;
+        font-size: style-variables.$font-size-22px;
+        text-align: center;
+        background: #F6F7F5;
+        // border: 1px solid #C4C4C4;
+        box-sizing: border-box;
+        // border-radius: 5px;
+        margin: 12px;
+        border: 1px solid rgba(69, 91, 100, 0.5);
+        border-radius: 10px;
+
+    }
+}
+
+.resend-otp-text {
+    position: relative;
+    right: 0rem;
+    left: 17.5rem;
+    color: #4ECACE;
+    font-size: style-variables.$font-size-13px;
+    font-weight: 500;
+}
+
+.resend-otp-timer-text {
+    position: relative;
+    right: 0rem;
+    left: 17.5rem;
+    color: #4ECACE;
+    font-size: style-variables.$font-size-13px;
+    font-weight: 500;
+}

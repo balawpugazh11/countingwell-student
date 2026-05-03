@@ -1,0 +1,49 @@
+
+@use '../../styles/style-variables.scss';
+.my-classwork {
+    .row-max-width {
+        width: min(35rem, 100%);
+        background: #FFFFFF;
+        box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
+        border-radius: 10px;
+        height: 46px;
+        box-sizing: border-box;
+    }
+
+    .no-homework-image-size {
+        width: min(20rem, 80%);
+        height: auto;
+    }
+
+    .no-homework-text {
+        font-size: style-variables.$font-size-19px;
+        font-weight: 600;
+        color: style-variables.$report-filter-label
+    }
+
+    .answer-status-text {
+        font-size: style-variables.$font-size-20px;
+        font-weight: 500;
+        color: #455B64;
+        cursor: pointer;
+
+        @media (max-width: 768px) {
+            font-size: style-variables.$font-size-16px;
+        }
+    }
+
+    .completed-tab {
+        background-color: #69C7C1;
+        color: white !important;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+    }
+
+    .not-completed-tab {
+        background-color: #69C7C1;
+        color: white !important;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+    }
+
+}

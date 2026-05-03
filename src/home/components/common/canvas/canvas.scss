@@ -1,0 +1,22 @@
+.canvas-preview{
+    background: #e9ecef;
+    border-radius: 3.75px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+
+}
+.scroll-view{
+    overflow: auto;
+    max-width: inherit;
+    margin: 0 !important;
+    max-height: 450px;
+    // max-width: 500px;
+}
+
+#scroll-1::-webkit-scrollbar {
+    height: 8px;
+    background-color: #F5F5F5;
+}
+
+#scroll-1::-webkit-scrollbar-thumb {
+    background-color: #999999;
+}

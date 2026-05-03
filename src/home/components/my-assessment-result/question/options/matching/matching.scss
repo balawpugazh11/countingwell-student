@@ -1,0 +1,112 @@
+@use '../../../../../styles/style-variables.scss';
+
+// Variables for consistency
+$primary-border: #B1ACE9;
+$card-min-height: 5.5rem;
+$shadow-light: 0px 4px 10px rgba(0, 0, 0, 0.1);
+
+.matching {
+    padding-bottom: 2rem;
+
+    .arrow-size {
+        width: 1.5rem;
+        height: auto;
+    }
+
+    .view-answer-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.6rem 1.2rem;
+        background: #F0ECFF;
+        border: 1.5px solid $primary-border;
+        border-radius: 10px;
+        font-weight: 700;
+        color: #6B52C8;
+        font-family: 'Mont';
+        transition: all 0.2s;
+
+        @media (max-width: 768px) {
+            padding: 0.5rem 1rem;
+            font-size: 0.9rem;
+        }
+
+        &:hover {
+            background: #E1D9FF;
+        }
+    }
+
+    .matching-question-container {
+        width: 100%;
+        margin-top: 1.5rem;
+
+        .question-option-wrapper {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); // 2 columns on desktop
+            gap: 2rem;
+            width: 100%;
+
+            @media (max-width: 992px) {
+                grid-template-columns: 1fr; // 1 column on smaller screens
+                gap: 1.2rem;
+            }
+        }
+
+        .matching-question {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            width: 100%;
+            padding: 0.5rem;
+            background: rgba(248, 250, 252, 0.5);
+            border-radius: 16px;
+
+            @media (max-width: 768px) {
+                gap: 0.5rem;
+                padding: 0.4rem;
+            }
+        }
+
+        .question-card {
+            flex: 1;
+            min-height: $card-min-height;
+            padding: 0.8rem 1rem;
+            border: 2px solid $primary-border;
+            box-shadow: $shadow-light;
+            border-radius: 16px;
+            background: #FFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            word-break: break-word;
+            font-family: 'Mont';
+            font-weight: 500;
+
+            @media (max-width: 768px) {
+                padding: 0.6rem;
+                font-size: 0.95rem;
+                min-height: 5rem;
+            }
+        }
+
+        .arrow-container {
+            flex: 0 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .arrow-image {
+            width: 2.5rem;
+            height: auto;
+            object-fit: contain;
+
+            @media (max-width: 768px) {
+                width: 1.6rem;
+            }
+        }
+    }
+}

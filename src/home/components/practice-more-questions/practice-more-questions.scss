@@ -1,0 +1,276 @@
+@use "../../styles/style-variables.scss";
+
+.practice-more-questions {
+
+    
+
+    .chapter-list {
+        .title {
+            font-size: style-variables.$font-size-28px;
+            font-weight: 700;
+        }
+
+        .image-size {
+            width: 100%;
+            max-width: 900px;
+            height: auto;
+            min-height: 60px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .divider-image-width {
+            width: 98%;
+            height: 1.5px;
+        }
+
+        .search-icon-width {
+            width: 35px;
+            position: relative;
+            left: 2.5rem;
+        }
+
+        .input-box {
+            width: 200px;
+            height: 48px;
+            background: #FFFFFF;
+            box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+            border-radius: 12px;
+            border: none;
+            text-indent: 40px;
+        }
+
+        .header-title-margin-top {
+            margin-top: -4rem;
+
+            @media (max-width: 767px) {
+                margin-top: 0;
+                padding-top: 0.5rem;
+            }
+        }
+
+        .breadcrumb {
+            font-size: style-variables.$font-size-16px;
+            color: style-variables.$sub-text-color;
+            font-weight: 600;
+    
+            background: transparent !important;
+            padding: 0 !important;
+    
+            .active {
+                color: #1C1C1C;
+            }
+        }
+    
+        .title-1:hover, .home:hover {
+            color: black;
+            font-weight: 800;
+        }
+    }
+
+    .practice-question-list {
+        
+        .image-size {
+            width: 100%;
+            max-width: 900px;
+            height: auto;
+            min-height: 60px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .sub-header-text {
+            font-size: style-variables.$font-size-20px;
+            font-weight: 500;
+            color: #353535;
+        }
+
+        .choose-complexity {
+            font-size: style-variables.$font-size-20px;
+            font-weight: 500;
+            color: #455B64;
+        }
+
+        .qustion-wrapper {
+            padding-top: 24px;
+        }
+
+        .complexity {
+            font-size: style-variables.$font-size-18px;
+            font-weight: 400;
+            color: #455B64;
+            cursor: pointer;
+        }
+
+        .header-for-practice-question {
+            margin-top: -4rem;
+
+            @media (max-width: 767px) {
+                margin-top: 0;
+                padding-top: 0.5rem;
+            }
+        }
+
+        .breadcrumb {
+            font-size: style-variables.$font-size-16px;
+            color: style-variables.$sub-text-color;
+            font-weight: 600;
+    
+            background: transparent !important;
+            padding: 0 !important;
+    
+            .active {
+                color: #1C1C1C;
+            }
+        }
+    
+        .title-1:hover, .home:hover {
+            color: black;
+            font-weight: 800;
+        }
+
+        .chapter-icon {
+            width: 2.5rem;
+            margin-top: -1rem;
+        }
+
+        .chapter-title {
+            font-size: style-variables.$font-size-26px;
+            font-weight: 700;
+            font-style: 'Mont';
+            font-family: 'Mont';
+        }
+
+        .divider-image-width {
+            width: 98%;
+            height: 1.5px;
+        }
+
+        
+        .verticleLine {
+            width: 0.5px !important;
+            background-color: #909090;
+             height: inherit;
+          }
+
+          .question-divider-image-width {
+            width: 100%;
+            height: 0.12rem;
+          }
+
+          
+
+          .selected-complexity-bg-color {
+            background-color: #6B52C8;
+            color: #FFFFFF;
+          }
+
+        .row-max-width {
+            width: 100%;
+            max-width: 718px;
+            background: #FFFFFF;
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
+            border-radius: 10px;
+            height: 46px;
+            margin-left: 0.1rem;
+            box-sizing: border-box;
+
+            @media (max-width: 767px) {
+                margin-left: 0;
+            }
+        }
+
+        .border-top-left-radius {
+            border-top-left-radius: 10px;
+            border-bottom-left-radius: 10px;
+        }
+
+        .border-top-right-radius {
+            border-top-right-radius: 10px;
+            border-bottom-right-radius: 10px;
+        }
+
+        .selected-question-bg {
+            background: rgba(107, 82, 200, 0.1);
+        }
+
+        .react-box {
+            width: 24px;
+            height: 24px;
+            border: 2px solid #263238;
+            // margin-left: 2.8rem;
+            border-radius: 3px;
+        }
+
+        .react-image-width {
+            width: 16px;
+            margin-left: 0.1rem;
+            margin-top: -0.3rem;
+          }
+
+        .practice-wrapper {
+            width: 100%;
+            max-width: 50rem;
+            box-sizing: border-box;
+            margin-left: 0.8rem;
+
+            @media (max-width: 767px) {
+                margin-left: 0;
+            }
+        }
+
+        .rect-active-bg {
+            background: #6B52C8 !important;
+        }
+
+        .practiced-question {
+            color: #455B64 !important;
+            font-size: style-variables.$font-size-16px !important;
+            font-weight: 500;
+        }
+
+        .box-wrapper {
+            max-width: 3rem;
+        }
+
+
+    }
+
+    
+// .cw-custom-modal-center {
+//     font-size: $font-size-12px;
+//     margin-top: 10rem;
+  
+//     .modal-content {
+//       border-radius: 20px;
+//       padding: 1rem;
+//     }
+  
+//     .header-text {
+//       font-size: 22px;
+//       font-weight: 700;
+//     }
+  
+//     .close-icon {
+//       width: 20px;
+//       float: right;
+      
+//     }
+  
+//     .sub-text {
+//       font-size: 0.9rem;
+//       font-weight: 500;
+//       margin-left: 2rem;
+//     }
+  
+//     .margin-left {
+//       margin-left: 5.5rem;
+//       margin-bottom: 1rem;
+//       font-weight: 800;
+//       font-size: 1rem;
+//     }
+//   }
+
+
+
+}

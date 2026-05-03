@@ -1,0 +1,332 @@
+@use '../../../../styles/style-variables.scss';
+.completed-assessments-list {
+
+    .breadcrumb {
+        font-size: style-variables.$font-size-16px;
+        color: style-variables.$sub-text-color !important;
+        font-weight: 600;
+
+        background: transparent !important;
+        padding: 0 !important;
+
+        .active {
+            color: #1C1C1C;
+        }
+    }
+
+    .title-1:hover,
+    .home:hover {
+        color: black;
+        font-weight: 800;
+    }
+
+    .title {
+        font-size: style-variables.$font-size-30px !important;
+        font-weight: 700 !important;
+        
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-22px !important;
+            text-align: center;
+        }
+    }
+
+    .header-image-size {
+        max-width: 100%;
+        object-fit: contain;
+        height: 5rem;
+        position: absolute;
+        top: 5rem;
+        right: 0;
+
+        @include style-variables.mobile-only {
+            position: relative;
+            top: 0;
+            margin: 1rem 0;
+        }
+    }
+
+    .divider-image-width {
+        width: 98%;
+        height: 1.8px;
+    }
+
+    
+    .stats-card {
+        border-radius: 10px;
+        background: #FFF;
+        box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+        border: 1px solid #455B6480;
+        width: 100%;
+        box-sizing: border-box;
+        min-height: 15rem;
+        position: relative;
+    
+        .chapter-background {
+            border-radius: 10px;
+            background: #E8E2FF;
+            padding: 1rem;
+            border-bottom-left-radius: 0 !important;
+            border-bottom-right-radius: 0 !important;
+    
+            .chapter-title {
+                font-size: style-variables.$font-size-20px;
+                font-weight: 800;
+                color: #263238;
+            }
+    
+            .chapters-count {
+                font-size: style-variables.$font-size-18px;
+                font-weight: 600;
+                color: #263238;
+            }
+    
+            .assessment-badge {
+                border-radius: 5px;
+                background: #D2CEE6;
+                font-size: style-variables.$font-size-12px;
+                font-weight: 600;
+            }
+    
+            .arrow-size {
+                width: 1.3rem !important;
+                margin-bottom: 0 !important;
+                padding-top: 2.2px !important;
+            }
+    
+            .completed-text {
+                color: #60D590;
+            }
+    
+            .not-started-text {
+                color: #EF5350;
+            }
+    
+            .inprogress-text {
+                color: #FF881A;
+            }
+    
+            .arrow-size-1 {
+                width: 1.2rem !important;
+                margin-bottom: 0 !important;
+    
+            }
+    
+            .assignment-status-text {
+                font-size: style-variables.$font-size-15px;
+                font-weight: 700;
+            }
+    
+            .status-text {
+                color: var(--light-50, rgba(69, 91, 100, 0.50));
+                font-size: 16px;
+                font-family: Mont;
+                font-weight: 600;
+            }
+    
+            .created-date {
+                font-size: style-variables.$font-size-20px;
+                font-weight: 600;
+                color: #263238;
+            }
+    
+            .due-date-passed-date-color {
+                color: #FF7C79 !important;
+            }
+    
+    
+    
+        }
+    
+        .icon-size {
+            width: 1.3rem;
+            margin-top: -0.2rem;
+            margin-right: 0.2rem;
+        }
+    
+        .due-date-passed {
+            color: #EF5350 !important;
+            font-size: style-variables.$font-size-16px !important;
+            font-weight: 600 !important;
+        }
+    
+    
+    
+        .chapter-image-size {
+            width: 4rem;
+            height: 4rem;
+            object-fit: contain;
+            margin-right: 0.75rem;
+            flex-shrink: 0;
+        }
+
+        .homework-card-footer {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            border-radius: 10px;
+
+            @include style-variables.mobile-only {
+                position: relative;
+                margin-top: 2rem;
+            }
+        }
+    
+        .homework-days-text {
+            position: absolute;
+            bottom: 2rem;
+            right: 0;
+            z-index: 1;
+            border-radius: 30px 0px 0px 30px;
+            background: #D2CEE6;
+            padding: 0.5rem;
+            width: 10rem;
+
+            @include style-variables.mobile-only {
+                position: relative;
+                bottom: 0;
+                width: 100%;
+                border-radius: 0;
+                text-align: center;
+            }
+        }
+    
+        .last-date-text {
+            font-size: style-variables.$font-size-16px;
+            font-weight: 600;
+            line-height: 0 !important;
+            padding: 0.8rem;
+            color: #FFFFFF !important;
+        }
+    
+        .last-date-bg {
+            background-color: #7E51D2 !important;
+            border-right: none !important;
+        }
+    
+        .remaining-days-text {
+            font-size: style-variables.$font-size-16px;
+            font-weight: 600;
+            line-height: 0 !important;
+            padding: 0.8rem;
+        }
+    
+        .days-count {
+            font-weight: 800;
+            font-size: style-variables.$font-size-22px;
+        }
+    
+        .button-padding {
+            padding-top: 2rem;
+        }
+    
+        .completed-button-padding {
+            padding-top: 1rem !important;
+        }
+    
+        .button-wrapper {
+            z-index: 2;
+            bottom: 1.5rem;
+            left: 50rem;
+            border-radius: 20px;
+            background: linear-gradient(90deg, #06C5D9 0%, #60D590 100%);
+            box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+            padding: 0.5rem;
+            padding-left: 1rem;
+            padding-right: 1rem;
+            min-width: 6.25rem;
+            height: 2.5rem;
+
+            @include style-variables.mobile-only {
+                left: 0;
+                bottom: 0;
+                margin: 1rem auto;
+                width: fit-content;
+            }
+        }
+    
+        .completed-left {
+            left: 38rem !important;
+            @include style-variables.mobile-only {
+                left: 0 !important;
+            }
+        }
+    
+        .button-gap {
+            gap: 6rem;
+            @include style-variables.mobile-only {
+                gap: 1rem;
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    
+        .view-answer-wrapper {
+            z-index: 2;
+            bottom: 1.5rem;
+            left: 25rem;
+            border-radius: 20px;
+            border: 1px solid #69C7C1;
+            background: white;
+            box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+            padding: 0.5rem;
+            width: 10rem;
+            height: 2.6rem;
+
+            @include style-variables.mobile-only {
+                left: 0;
+                bottom: 0;
+                margin: 1rem auto;
+                width: 100%;
+                max-width: 12rem;
+            }
+        }
+    
+        .start-button {
+            font-size: style-variables.$font-size-16px;
+            font-weight: 600;
+            color: white;
+        }
+    
+        .view-answer-button {
+            font-size: style-variables.$font-size-16px;
+            font-weight: 600;
+            color: #69C7C1;
+        }
+    
+        .exam-pad-size {
+            width: 1rem;
+        }
+    
+        .assessmentCardText {
+            font-size: style-variables.$font-size-16px;
+            font-weight: 600;
+            color: style-variables.$sub-text-color;
+        }
+    
+        .boldText {
+            font-size: style-variables.$font-size-20px;
+            font-weight: 800;
+            color: black;
+        }
+    
+        .correct-button {
+            padding: 0.3rem 1.5rem;
+            font-size: style-variables.$font-size-19px;
+            border-radius: 20px;
+        }
+    
+        .incorrect-button {
+            background-color: #FDDADC;
+            padding: 0.3rem 1.5rem;
+            font-size: style-variables.$font-size-19px;
+            border-radius: 20px;
+        }
+    
+        .not-answered-button {
+            background-color: #EDEDED;
+            padding: 0.3rem 1.5rem;
+            font-size: style-variables.$font-size-19px;
+            border-radius: 20px;
+        }
+    }
+}

@@ -1,0 +1,44 @@
+@use '../../../../styles/style-variables.scss';
+
+.binary-question {
+    .option-wrapper-for-binary {
+        gap: 1.5rem;
+        flex-wrap: wrap;
+
+        @media (max-width: 768px) {
+            gap: 1rem;
+        }
+    }
+
+    .option-button {
+        border: 1px solid #6f42c1;
+        border-radius: 10px;
+        margin-bottom: 1.5rem;
+        margin-top: 1rem;
+        padding: 0.8rem 4rem;
+        box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.3);
+        background: linear-gradient(180deg, #FFFFFF 0%, #D1C9ED 100%);
+        font-size: style-variables.$font-size-18px;
+        font-weight: 600;
+        text-align: center;
+        min-width: 12rem;
+
+        @media (max-width: 768px) {
+            padding: 0.7rem 2rem;
+            min-width: 8rem;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 480px) {
+            width: 100%;
+            margin-right: 0 !important;
+            min-width: 100%;
+            padding: 0.7rem 1rem;
+        }
+    }
+
+    .selected-option-bg {
+        background: #6f42c1 !important;
+        color: #FFFFFF !important;
+    }
+}

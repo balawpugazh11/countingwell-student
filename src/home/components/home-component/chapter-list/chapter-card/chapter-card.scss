@@ -1,0 +1,108 @@
+@use '../../../../styles/style-variables.scss';
+
+.home-chapter-card {
+    width: 100%;
+    height: 11.5rem;
+    border-radius: 20px;
+    padding: 1.5rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #FFFFFF;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(0, 0, 0, 0.02);
+    cursor: pointer;
+
+    @media (max-width: 768px) {
+        height: auto;
+        min-height: 5rem;
+        flex-direction: row;
+        align-items: center;
+        padding: 1rem 1.25rem;
+        border-radius: 16px;
+    }
+
+    &:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        border-color: rgba(33, 184, 199, 0.1);
+
+        .chapter-image-size {
+            transform: scale(1.1) rotate(-5deg);
+            background: rgba(255, 255, 255, 0.8);
+        }
+
+        .blue-arrow-icon-size {
+            transform: translateX(5px) scale(1.1);
+            filter: drop-shadow(0 0 8px rgba(33, 184, 199, 0.4));
+        }
+    }
+
+    .chapter-image-size {
+        width: 4rem;
+        height: 4rem;
+        object-fit: contain;
+        background: rgba(255, 255, 255, 0.5);
+        backdrop-filter: blur(4px);
+        padding: 0.5rem;
+        border-radius: 12px;
+        transition: all 0.4s ease;
+
+        @media (max-width: 768px) {
+            width: 2.5rem;
+            height: 2.5rem;
+            padding: 0.4rem;
+        }
+    }
+
+    .chapter-title {
+        font-size: 1.15rem;
+        font-weight: 800;
+        color: #1a202c;
+        margin-top: 0.5rem;
+        @media (max-width: 768px) {
+            font-size: 1rem;
+            margin-top: 0;
+            margin-left: 1rem;
+            flex: 1;
+        }
+    }
+
+    .chapter-progress-bar {
+        width: 100%;
+        max-width: 14rem;
+        height: 8px;
+        background-color: #edf2f7;
+        border-radius: 10px;
+        overflow: hidden;
+
+        .chapter-inner-progress {
+            background: linear-gradient(90deg, #4C95F3 0%, #21B8C7 100%) !important;
+            height: 100%;
+            border-radius: 10px;
+        }
+    }
+
+    .progress-value {
+        font-size: 0.8rem;
+        font-weight: 700;
+        color: #718096;
+    }
+
+    .lock-icon-size {
+        width: 1.8rem;
+    }
+
+    .blue-arrow-icon-size {
+        width: 2.8rem;
+        transition: all 0.3s ease;
+        filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.05));
+
+        @media (max-width: 768px) {
+            width: 2.2rem;
+            margin-left: auto;
+        }
+    }
+}

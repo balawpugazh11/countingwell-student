@@ -1,0 +1,83 @@
+@use '../../../../../styles/style-variables.scss';
+
+.fill-in-the-blank {
+    .arrow-size {
+        width: 1.8rem;
+    }
+
+    .view-answer-button {
+        @include style-variables.toggle-button;
+    }
+
+    .blank-wrapper {
+        width: 50%;
+        min-height: 3.5rem;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+        border-radius: 12px;
+        padding: 0.8rem 1rem;
+        background: #FFF;
+        display: flex;
+        align-items: center;
+        margin: 1rem 0;
+
+        @media (max-width: 992px) {
+            width: 80%;
+        }
+
+        @media (max-width: 768px) {
+            width: 100%;
+            height: auto;
+            padding: 0.6rem;
+        }
+
+        .dropdown-input, .blank-option {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            flex-wrap: nowrap; // Changed to non-wrapping flex container
+        }
+
+        .alphabet-option {
+            width: auto !important;
+            display: inline-flex !important; // Forced inline-flex
+            align-items: center !important; // Vertically center the circle
+            justify-content: center !important; // Horizontally center the circle
+            margin-right: 0.5rem;
+            flex-shrink: 0;
+
+            .circle {
+                width: 32px !important;
+                height: 32px !important;
+                border-radius: 50%;
+                color: white;
+                display: flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+                font-size: 0.9rem;
+                font-weight: 600;
+                flex-shrink: 0;
+                padding: 0 !important; // Override p-1 from JS
+                line-height: 1 !important;
+            }
+        }
+
+        .option-separator, .option-separator-2 {
+            height: 2.5rem;
+            margin: 0 0.5rem;
+            opacity: 0.6;
+            flex-shrink: 0;
+
+            @media (max-width: 768px) {
+                display: none; // Hide on mobile to prevent layout breakage
+            }
+        }
+
+        .dropdown-arrow-size {
+            width: 1rem;
+            margin-left: auto; // Correctly pins to the right in flex context
+            flex-shrink: 0;
+            margin-top: 0 !important; // Removed old margin-top
+            float: none !important; // Removed old float
+        }
+    }
+}

@@ -1,0 +1,55 @@
+@use '../../../styles/style-variables.scss';
+
+.option-wrapper-for-clicker {
+
+    flex-wrap:wrap;
+    max-width: 100% !important;
+    gap: 1rem;
+
+    .option-border {
+        border: 1px solid;
+        border-radius: 14px;
+        padding: 1rem;
+
+        @include style-variables.mobile-only {
+            padding-left: 20px !important;
+        }
+    }
+
+    .expand-icon {
+        width: 1.6rem;
+    }
+}
+
+.fixed-column-width {
+    max-width: 49.5% !important;
+    
+    @include style-variables.mobile-only {
+        max-width: 100% !important;
+        width: 100%;
+    }
+}
+
+
+.option-wrapper-for-full-screen {
+
+    flex-wrap:wrap;
+    max-width: 95% !important;
+    gap: 0.2rem;
+
+    .option-border {
+        border: 1px solid;
+        border-radius: 14px;
+        padding: 1rem;
+        height: auto;
+        min-height: 6rem;
+
+        @include style-variables.mobile-only {
+            padding-left: 20px !important;
+        }
+    }
+
+    .expand-icon {
+        width: 1.6rem;
+    }
+}

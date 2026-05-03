@@ -1,0 +1,33 @@
+@use '../../../../../styles/style-variables.scss';
+
+.single-select {
+    .arrow-size {
+        width: 1.8rem;
+    }
+
+    
+
+    padding-bottom: 2rem;
+
+    @include style-variables.mobile-only {
+        padding-bottom: 20px !important; // Fix excessive spacing
+    }
+
+    :global(.question-title) { // Use :global if QuestionTitle is a shared component with its own styles
+        @include style-variables.mobile-only {
+            display: flex !important;
+            flex-direction: column !important;
+            flex-wrap: wrap !important;
+            align-items: flex-start !important;
+        }
+    }
+
+    .view-answer-button {
+        @include style-variables.toggle-button;
+
+        @include style-variables.mobile-only {
+            width: 90% !important;
+            margin: 1rem auto !important;
+        }
+    }
+}

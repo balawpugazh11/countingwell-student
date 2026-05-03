@@ -1,0 +1,98 @@
+@use '../../../styles/style-variables.scss';
+
+.header-image-wrapper {
+    .assessment-header {
+        background-color: #6B52C8;
+        padding: 1rem 1.5rem;
+        width: 100%;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+
+        @media (max-width: 768px) {
+            padding: 0.75rem 1rem;
+        }
+    }
+}
+
+.assessment-pagination {
+    padding: 1rem 0;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #E2E8F0;
+    background: white;
+    
+    .pagination-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        width: 100%;
+        overflow-x: auto;
+        padding: 0.5rem 0.25rem;
+        scrollbar-width: none; // Firefox
+        -ms-overflow-style: none; // IE/Edge
+        
+        &::-webkit-scrollbar {
+            display: none;
+        }
+
+        .question-number {
+            flex: 0 0 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            font-weight: 700;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            background: #F7FAFC;
+            color: #4A5568;
+            border: 2px solid transparent;
+
+            @media (max-width: 768px) {
+                flex: 0 0 36px;
+                height: 36px;
+                font-size: 0.9rem;
+            }
+
+            &:hover {
+                background: #EDF2F7;
+                transform: translateY(-2px);
+            }
+        }
+
+        .active-page-circle {
+            background: #6B52C8 !important;
+            color: white !important;
+            box-shadow: 0 4px 10px rgba(107, 82, 200, 0.3);
+        }
+
+        .flagged-circle {
+            border: 2px solid #E98A24 !important;
+            background: #FFF5F0;
+            color: #E98A24;
+        }
+
+        .answered-color {
+            background: #EBF4FF;
+            color: #3182CE;
+            border-color: #BEE3F8;
+        }
+
+        .not-answered-color {
+            opacity: 0.6;
+        }
+    }
+
+    .arrow-size {
+        width: 1.25rem;
+        height: 1.25rem;
+        padding: 0.25rem;
+        cursor: pointer;
+        opacity: 0.6;
+        transition: opacity 0.2s;
+
+        &:hover {
+            opacity: 1;
+        }
+    }
+}

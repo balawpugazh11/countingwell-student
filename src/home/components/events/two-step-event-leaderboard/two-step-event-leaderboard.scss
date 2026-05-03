@@ -1,0 +1,113 @@
+@use '../../../styles/style-variables.scss';
+
+.event-leaderboard {
+    width: 100%;
+    padding: 1rem 0;
+
+    .breadcrumb {
+        font-size: 1rem;
+        color: #718096;
+        font-weight: 600;
+        margin-bottom: 1.5rem;
+        display: flex;
+        gap: 0.5rem;
+
+        .active {
+            color: #2D3748;
+        }
+    }
+
+    .header-text {
+        font-size: clamp(1.5rem, 2vw + 1rem, 2rem);
+        font-weight: 800;
+        color: #1A202C;
+        margin-bottom: 0.5rem;
+    }
+
+    .sub-header-text {
+        font-size: 1.1rem;
+        font-weight: 500;
+        color: #4A5568;
+        margin-bottom: 2rem;
+    }
+
+    .row-wrapper {
+        width: 100%;
+        max-width: 800px;
+        background: white;
+        border-radius: 16px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        margin-bottom: 1rem;
+        padding: 1rem 1.5rem;
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+        transition: transform 0.2s;
+        border: 1px solid #E2E8F0;
+
+        &:hover {
+            transform: translateX(5px);
+            border-color: #6B52C8;
+        }
+
+        @media (max-width: 768px) {
+            padding: 0.75rem 1rem;
+            gap: 1rem;
+            
+            &:hover {
+                transform: none;
+            }
+        }
+
+        .circle {
+            flex: 0 0 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #F0EFFF;
+            color: #6B52C8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.1rem;
+
+            @media (max-width: 768px) {
+                flex: 0 0 40px;
+                height: 40px;
+                font-size: 0.9rem;
+            }
+        }
+
+        .info-container {
+            flex-grow: 1;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .name-text {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #2D3748;
+
+            @media (max-width: 768px) {
+                font-size: 1rem;
+            }
+        }
+
+        .marks-text {
+            font-size: 1rem;
+            font-weight: 800;
+            color: #6B52C8;
+            background: #F8F7FF;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+
+            @media (max-width: 768px) {
+                font-size: 0.9rem;
+                padding: 0.25rem 0.75rem;
+            }
+        }
+    }
+}

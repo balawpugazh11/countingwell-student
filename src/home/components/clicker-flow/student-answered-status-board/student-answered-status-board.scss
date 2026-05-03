@@ -1,0 +1,118 @@
+@use '../../../styles/style-variables.scss';
+
+.student-answered-status-board {
+    width: 15rem;
+    min-height: 100vh;
+    background-color: rgb(240, 248, 240);
+    padding: 1rem;
+    overflow-y: auto;
+    box-sizing: border-box;
+
+    @include style-variables.mobile-only {
+        width: 100%;
+        min-height: auto;
+        max-height: 40vh;
+    }
+
+
+    .timer-text {
+        font-size: style-variables.$font-size-18px !important;
+        color: black;
+    }
+
+    .button-wrapper {
+        max-width: 100%;
+        max-height: none !important;
+        flex-wrap: wrap;
+        display: flex;
+        gap: 0.5rem;
+    }
+
+    .pause-button-image-size {
+        width: 1.4rem;
+    }
+
+    .student-roll-number-button {
+        color: white;
+        background-color: #20D2F6;
+        border-radius: 10px;
+        width: 3.5rem;
+        height: 2.5rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: style-variables.$font-size-18px;
+        font-weight: 600;
+
+        @include style-variables.mobile-only {
+            width: 2.5rem;
+            height: 2rem;
+            font-size: style-variables.$font-size-14px;
+        }
+    }
+
+    .enable-button {
+        background-color: #000080 !important;
+    }
+}
+
+.large-student-answered-status-board {
+    width: 30rem;
+    max-width: 100%;
+    max-height: 100vh;
+    background-color: rgb(240, 248, 240);
+    padding: 1rem;
+    overflow: auto;
+    box-sizing: border-box;
+
+    @include style-variables.mobile-only {
+        width: 100%;
+        max-height: 50vh;
+    }
+
+
+    .timer-text {
+        font-size: style-variables.$font-size-36px !important;
+        color: black;
+        font-weight: 600;
+
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-24px !important;
+        }
+    }
+
+    .button-wrapper {
+        max-width: 100%;
+        flex-wrap: wrap;
+        display: flex;
+        gap: 0.8rem;
+    }
+
+    .pause-button-image-size {
+        width: 1.4rem;
+    }
+
+    .student-roll-number-button {
+        color: white;
+        background-color: #20D2F6;
+        border-radius: 10px;
+        width: 5rem;
+        height: 5rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 42px;
+        font-weight: 600;
+
+        @include style-variables.mobile-only {
+            width: 3rem;
+            height: 3rem;
+            font-size: 24px;
+        }
+    }
+
+    .enable-button {
+        background-color: #000080 !important;
+    }
+
+}

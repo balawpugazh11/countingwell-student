@@ -1,0 +1,367 @@
+@use "../../../../styles/style-variables.scss";
+
+.practice {
+    .chapter-list {
+        .title {
+            font-size: style-variables.$font-size-28px;
+            font-weight: 700;
+        }
+
+        .image-size {
+            width: 900px;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .divider-image-width {
+            width: 98%;
+            height: 1.5px;
+        }
+
+        .search-icon-width {
+            width: 35px;
+            position: relative;
+            left: 2.5rem;
+            
+            @include style-variables.mobile-only {
+                left: 0.5rem;
+            }
+        }
+
+        .input-box {
+            width: 200px;
+            max-width: 100%;
+            height: 48px;
+            background: #FFFFFF;
+            box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+            border-radius: 12px;
+            border: none;
+            text-indent: 40px;
+        }
+
+        .header-title-margin-top {
+            margin-top: -4rem;
+            @include style-variables.mobile-only {
+                margin-top: 0;
+            }
+        }
+
+        .breadcrumb {
+            font-size: style-variables.$font-size-16px;
+            color: style-variables.$sub-text-color;
+            font-weight: 600;
+
+            background: transparent !important;
+            padding: 0 !important;
+
+            .active {
+                color: #1C1C1C;
+            }
+        }
+
+        .title-1:hover,
+        .home:hover {
+            color: black;
+            font-weight: 800;
+        }
+    }
+
+    .practice-question-list {
+
+        .image-size {
+            width: 900px;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .sub-header-text {
+            font-size: style-variables.$font-size-20px;
+            font-weight: 500;
+            color: #353535;
+        }
+
+        .choose-complexity {
+            font-size: style-variables.$font-size-20px;
+            font-weight: 500;
+            color: #455B64;
+        }
+
+        .qustion-wrapper {
+            padding-top: 24px;
+        }
+
+        .complexity {
+            font-size: style-variables.$font-size-18px;
+            font-weight: 400;
+            color: #455B64;
+            cursor: pointer;
+        }
+
+        .header-for-practice-question {
+            margin-top: -4rem;
+            @include style-variables.mobile-only {
+                margin-top: 0;
+            }
+        }
+
+        .breadcrumb {
+            font-size: style-variables.$font-size-16px;
+            color: style-variables.$sub-text-color;
+            font-weight: 600;
+
+            background: transparent !important;
+            padding: 0 !important;
+
+            .active {
+                color: #1C1C1C;
+            }
+        }
+
+        .title-1:hover,
+        .home:hover {
+            color: black;
+            font-weight: 800;
+        }
+
+        .chapter-icon {
+            width: 2.5rem;
+        }
+
+        .chapter-title {
+            font-size: style-variables.$font-size-26px;
+            font-weight: 700;
+            font-family: 'Mont';
+        }
+
+        .divider-image-width {
+            width: 98%;
+            height: 1.5px;
+        }
+
+
+        .verticleLine {
+            width: 0.5px !important;
+            background-color: #909090;
+            height: inherit;
+        }
+
+        .question-divider-image-width {
+            width: 100%;
+            max-width: 70rem;
+            height: auto;
+            min-height: 0.12rem;
+        }
+
+
+
+        .selected-complexity-bg-color {
+            background-color: #6B52C8;
+            color: #FFFFFF;
+        }
+
+        .row-max-width {
+            max-width: 718px;
+            width: 100%;
+            background: #FFFFFF;
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
+            border-radius: 10px;
+            height: auto;
+            min-height: 46px;
+            margin-left: 0;
+
+            @include style-variables.mobile-only {
+                flex-wrap: wrap;
+            }
+        }
+
+        .border-top-left-radius {
+            border-top-left-radius: 10px;
+            border-bottom-left-radius: 10px;
+        }
+
+        .border-top-right-radius {
+            border-top-right-radius: 10px;
+            border-bottom-right-radius: 10px;
+        }
+
+        .selected-question-bg {
+            background: rgba(107, 82, 200, 0.1);
+        }
+
+        .react-box {
+            width: 24px;
+            height: 24px;
+            border: 2px solid #263238;
+            border-radius: 3px;
+        }
+
+        .react-image-width {
+            width: 16px;
+            margin-left: 0.1rem;
+            margin-top: -0.3rem;
+        }
+
+        .practice-wrapper {
+            width: 50rem;
+            max-width: 100%;
+            margin-left: 0;
+
+            @include style-variables.mobile-only {
+                width: 100%;
+                margin: 0;
+            }
+        }
+
+        .rect-active-bg {
+            background: #6B52C8 !important;
+        }
+
+        .practiced-question {
+            color: #455B64 !important;
+            font-size: style-variables.$font-size-16px !important;
+            font-weight: 500;
+        }
+
+        .box-wrapper {
+            max-width: 3rem;
+        }
+
+
+    }
+
+    .mcq-activity-card {
+        border-radius: 18px;
+        background: #DDF;
+        box-shadow: 0px 4px 4px 0px rgba(194, 194, 194, 0.25);
+        position: relative;
+        width: 100%;
+        box-sizing: border-box;
+
+        .book-with-apple {
+            width: 2.8rem;
+        }
+
+        .heading {
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .case-study-bg {
+            width: 6rem;
+            position: absolute;
+            right: 1.2rem;
+            top: 1.75rem;
+
+            @include style-variables.mobile-only {
+                position: relative;
+                right: 0;
+                top: 0;
+                margin: 0 auto;
+            }
+        }
+
+        .divider {
+            border: 0.5px solid #C9C9C9;
+            width: initial;
+        }
+
+        .arrow-size-for-case-study {
+            width: 0.6rem;
+            position: relative;
+            z-index: 9999;
+            margin-right: 1.2rem;
+        }
+
+
+        .view-more-icon {
+            width: 1.2rem;
+        }
+
+        .view-more-text {
+            color: #009AFF;
+            font-size: style-variables.$font-size-15px;
+            font-weight: 600;
+        }
+
+        .case-study-item {
+            border-radius: 20px;
+            background: #FFF;
+            width: 100%;
+            padding: 1.5rem;
+            box-sizing: border-box;
+        }
+
+        .case-study {
+            border: 1px solid rgb(234, 230, 230);
+            border-radius: 10px;
+            padding: 1rem;
+            padding-left: 0 !important;
+
+            @include style-variables.mobile-only {
+                padding-left: 1rem !important;
+            }
+        }
+
+        .case-study-title {
+            font-size: style-variables.$font-size-20px;
+            font-weight: 700;
+            color: #353535;
+        }
+
+        .case-study-image {
+            width: 40rem;
+            max-width: 100%;
+            height: auto;
+            margin-left: 0rem;
+        }
+
+        .column-max-width {
+            max-width: 0.2% !important;
+        }
+
+        .sub-heading {
+            font-size: style-variables.$font-size-16px;
+            font-weight: 800;
+        }
+
+        .sr-no {
+            font-weight: 800 !important;
+            font-size: 16px !important;
+            padding: 0px !important;
+            margin-bottom: 0px !important;
+        }
+
+        p {
+            font-weight: 500 !important;
+            font-size: 14px !important;
+            padding: 0px !important;
+            margin-bottom: 0px !important;
+        }
+
+        .watch-video-text {
+            font-size: 11.5px;
+            font-weight: 600;
+            color: #FFFFFF;
+            align-self: center;
+            background-color: #21B8C7;
+            border-radius: 8px;
+        }
+
+        .learning-resources-text {
+            background-color: #1D919C !important;
+        }
+
+        .chapter-activity-download {
+            img {
+                min-width: 20px !important;
+                max-width: 20px !important;
+            }
+        }
+
+        .case_study_title {
+            font-size: style-variables.$font-size-16px !important;
+            font-weight: 800 !important;
+        }
+
+    }
+}

@@ -1,0 +1,80 @@
+@use '../../../../styles/style-variables.scss';
+.quotes-title {
+    margin-left: 6rem;
+    margin-bottom: 5rem;
+
+    @include style-variables.mobile-only {
+        margin-left: 0;
+        padding: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .quote-text-wrapper {
+        width: 85%;
+        height: auto;
+        padding: 1rem;
+        border-radius: 10px;
+        margin-top: 12rem;
+        
+        @include style-variables.mobile-only {
+            width: 100%;
+            margin-top: 2rem;
+        }
+    }
+
+    .leaderboard-text {
+        font-size: style-variables.$font-size-32px;
+        font-weight: 800;
+        margin-left: 1rem;
+        
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-24px;
+            margin-left: 0;
+            text-align: center;
+        }
+    }
+
+    .quote-text {
+        font-size: style-variables.$font-size-32px;
+        font-weight: 800;
+        font-style: italic;
+
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-22px;
+            text-align: center;
+        }
+    }
+
+    .question-number {
+        font-size: style-variables.$font-size-32px;
+        font-weight: 700;
+        
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-24px;
+        }
+    }
+
+    .quiz-button {
+        background-color: #06C5D9;
+        color: white;
+        font-size: style-variables.$font-size-32px;
+        border-radius: 50px;
+        padding: 0.2rem 1rem;
+        
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-20px;
+        }
+    }
+
+    .subject-text {
+        padding-right: 10px;
+        border-right: 2px solid darkgray;
+        font-size: style-variables.$font-size-32px;
+        
+        @include style-variables.mobile-only {
+            font-size: style-variables.$font-size-20px;
+            border-right: none;
+            padding-right: 0;
+        }
+    }
+}

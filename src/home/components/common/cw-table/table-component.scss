@@ -1,0 +1,136 @@
+@use "../../../styles/style-variables.scss";
+
+.report {
+    width: 100%;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    border: 1px solid #E2E8F0;
+    margin-bottom: 2rem;
+
+    .table-responsive {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        
+        &::-webkit-scrollbar {
+            height: 6px;
+        }
+        &::-webkit-scrollbar-thumb {
+            background: #CBD5E0;
+            border-radius: 10px;
+        }
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 34rem;
+    }
+
+    .icon-column {
+        width: 4.5rem;
+    }
+
+    .header {
+        background: #F8FAFC;
+        border-bottom: 2px solid #EDF2F7;
+        
+        th {
+            padding: 1.25rem 1rem;
+            color: #4A5568;
+            font-size: 0.95rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            text-align: left;
+        }
+    }
+
+    .content {
+        .row-card {
+            border-bottom: 1px solid #EDF2F7;
+            transition: background 0.2s;
+
+            &:hover {
+                background: #F7FAFC;
+            }
+
+            td {
+                padding: 1.25rem 1rem;
+                vertical-align: middle;
+            }
+
+            .title {
+                font-size: 1rem;
+                font-weight: 700;
+                color: #2D3748;
+            }
+
+            .value {
+                font-size: 0.95rem;
+                color: #718096;
+                font-weight: 500;
+            }
+
+            .icon-box {
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+
+                .icon-circle {
+                    width: 40px;
+                    height: 40px;
+                    border-radius: 12px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    background: #F0EFFF;
+                    color: #6B52C8;
+                }
+
+                .icon {
+                    width: 20px;
+                    height: 20px;
+                }
+
+                .icon-circle-color-0 { background: #EBF4FF; color: #3182CE; }
+                .icon-circle-color-1 { background: #F0FFF4; color: #38A169; }
+                .icon-circle-color-2 { background: #FFF5F5; color: #E53E3E; }
+                .icon-circle-color-3 { background: #FFFBEB; color: #D69E2E; }
+            }
+        }
+    }
+
+    @media (max-width: 767.98px) {
+        table {
+            min-width: 30rem;
+        }
+
+        .header th,
+        .content .row-card td {
+            padding: 0.875rem 0.75rem;
+        }
+
+        .content .row-card {
+            .title {
+                font-size: 0.95rem;
+            }
+
+            .value {
+                font-size: 0.875rem;
+            }
+
+            .icon-box {
+                gap: 0.5rem;
+
+                .icon-circle {
+                    width: 2rem;
+                    height: 2rem;
+                    border-radius: 0.75rem;
+                }
+            }
+        }
+    }
+}

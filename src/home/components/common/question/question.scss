@@ -1,0 +1,21 @@
+@use '../../../styles/style-variables.scss';
+
+.cw-question {
+    width: 100%;
+    max-width: 100vw;
+    box-sizing: border-box;
+    
+    /* Ensure content doesn't cause horizontal scroll on mobile */
+    overflow-x: hidden;
+    
+    @media (max-width: 768px) {
+        padding: 0 1rem;
+        
+        /* Adjust font sizes and margins for mobile devices */
+        font-size: 0.95rem;
+    }
+
+    @media (max-width: 480px) {
+        padding: 0 0.5rem;
+    }
+}

@@ -1,0 +1,24 @@
+@use '../../../../styles/style-variables.scss';
+
+.prep-kit-common-error-experience {
+    .breadcrumb {
+        position: relative;
+        z-index: 99999;
+        font-size: style-variables.$font-size-16px;
+        color: style-variables.$sub-text-color !important;
+        font-weight: 600;
+
+        background: transparent !important;
+        padding: 0 !important;
+
+        .active {
+            color: #1C1C1C;
+        }
+    }
+
+    .title-1:hover,
+    .home:hover {
+        color: black;
+        font-weight: 800;
+    }
+}

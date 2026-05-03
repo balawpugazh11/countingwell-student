@@ -1,0 +1,223 @@
+@use '../../../styles/style-variables.scss';
+
+.bar-wrapper {
+  width: 50%;
+  box-sizing: border-box;
+
+  @include style-variables.mobile-only {
+      width: 100%;
+      padding: 1rem;
+  }
+
+  .question-score-text {
+    font-size: style-variables.$font-size-32px;
+    font-weight: 700;
+    
+    @include style-variables.mobile-only {
+        font-size: style-variables.$font-size-22px;
+        text-align: center;
+    }
+  }
+
+  .chart-container {
+    width: 85%;
+    margin: 2rem 6rem;
+    text-align: center;
+    position: relative;
+    
+    @include style-variables.mobile-only {
+        width: 100%;
+        margin: 1rem 0;
+        padding-left: 2rem; // Space for Y-axis
+        box-sizing: border-box;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    .bar-chart {
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-end;
+      height: 40vh;
+      padding: 20px;
+      margin-top: 20px;
+      position: relative;
+      padding-bottom: 0px !important;
+    }
+
+    .x-axis-label {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    .y-axis {
+      position: absolute;
+      left: -70px;
+      top: 0px;
+      height: 40vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      
+      @include style-variables.mobile-only {
+          left: -2.5rem;
+      }
+    }
+
+    .y-axis-label {
+      font-size: style-variables.$font-size-24px;
+      padding-right: 10px;
+      font-weight: 600;
+      
+      @include style-variables.mobile-only {
+          font-size: style-variables.$font-size-14px;
+      }
+    }
+
+    .y-axis-label:nth-of-type(1) {
+      padding-top: 0;
+    }
+
+    .y-axis-label:nth-of-type(6) {
+      padding-bottom: 0;
+    }
+
+    .y-axis-label {
+      flex: 1;
+    }
+
+    .bar {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      width: 70px;
+      height: 100%;
+      position: relative;
+      
+      @include style-variables.mobile-only {
+          width: 40px;
+      }
+    }
+
+    .bar-inner {
+      width: 100%;
+      transition: height 0.3s ease;
+      height: 0;
+      position: relative;
+    }
+
+    .bar-percentage {
+      position: absolute;
+      top: -50px;
+      font-size: style-variables.$font-size-30px;
+      color: #000;
+      right: 0px;
+      font-weight: 600;
+      
+      @include style-variables.mobile-only {
+          font-size: style-variables.$font-size-16px;
+          top: -30px;
+      }
+    }
+
+
+    .label {
+      margin-top: 10px;
+      font-size: style-variables.$font-size-28px;
+      font-weight: 600;
+      
+      @include style-variables.mobile-only {
+          font-size: style-variables.$font-size-16px;
+      }
+    }
+
+    .x-axis-header {
+      font-size: style-variables.$font-size-30px;
+      font-weight: 600;
+      margin-top: -1.5rem;
+      position: relative;
+      
+      @include style-variables.mobile-only {
+          font-size: style-variables.$font-size-18px;
+      }
+
+      &::before {
+        content: '';
+        position: absolute;
+        bottom: 40%;
+        left: 62%;
+        width: 10%;
+        height: 0;
+        border-bottom: 2px solid black;
+      }
+    
+      &::after {
+        content: '';
+        position: absolute;
+        bottom: 32%;
+        left: 72%;
+        margin-bottom: -5px;
+        border-top: 10px solid transparent;
+        border-bottom: 10px solid transparent;
+        border-left: 32px solid black;
+      }
+    }
+
+    .bar-chart {
+      border-left: 2px dashed #000;
+      border-bottom: 2px solid #000;
+      position: relative;
+    }
+
+    .bar {
+      position: relative;
+    }
+
+    .bar-inner {
+      border-radius: 5px;
+    }
+
+    .y-axis-header {
+      transform: rotate(-90deg);
+      transform-origin: left bottom;
+      font-size: style-variables.$font-size-30px;
+      font-weight: 600;
+      margin-left: -4.5rem;
+      width: 71%;
+      position: relative;
+
+      @include style-variables.mobile-only {
+          font-size: style-variables.$font-size-18px;
+          margin-left: -2rem;
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 2px;
+        left: 79%;
+        width: 0;
+        height: 100%;
+        border-left: 2px solid black;
+        transform: rotate(90deg);
+      }
+    
+      &::after {
+        content: "";
+        position: absolute;
+        top: 9px;
+        left: 86%;
+        margin-left: -5px;
+        border-left: 10px solid transparent;
+        border-right: 10px solid transparent;
+        border-bottom: 32px solid black;
+        transform: rotate(90deg);
+      }
+    }
+
+  }
+}

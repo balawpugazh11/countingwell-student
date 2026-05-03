@@ -1,0 +1,115 @@
+@use '../../styles/style-variables.scss';
+
+.chapter-list {
+    padding: 2rem 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    @media (max-width: 768px) {
+        padding: 1rem 1rem;
+    }
+
+    .menu-heading {
+        font-size: clamp(1.5rem, 4vw, 2rem) !important;
+        font-weight: 800 !important;
+        color: #1A202C;
+        margin-bottom: 1.5rem;
+    }
+
+    .breadcrumb {
+        font-size: 0.9rem;
+        color: #718096;
+        font-weight: 600;
+        margin-bottom: 1rem;
+        background: transparent !important;
+        padding: 0 !important;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+
+        .active {
+            color: #1A202C;
+            font-weight: 700;
+        }
+    }
+
+    .title-1:hover,
+    .home:hover {
+        color: #6B52C8;
+    }
+    
+    .enable {
+        border: 2px solid #6B52C8 !important;
+        background-color: #F3F0FF !important;
+    }
+
+    .locked-bg-colour {
+        background: #F7FAFC !important;
+        opacity: 0.8;
+    }
+
+    .chapter-card {
+        display: flex;
+        background: #FFFFFF;
+        border: 1px solid #E2E8F0;
+        padding: 1.25rem 1.5rem;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        border-radius: 16px;
+        margin-bottom: 1rem;
+        transition: all 0.2s ease;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+
+        &:hover {
+            border-color: #6B52C8;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(107, 82, 200, 0.1);
+        }
+
+        @media (max-width: 576px) {
+            padding: 1rem;
+            flex-direction: row;
+            text-align: left;
+        }
+
+        .chapter-icon {
+            width: 44px;
+            height: 44px;
+            object-fit: contain;
+            flex-shrink: 0;
+
+            @media (max-width: 576px) {
+                width: 40px;
+                height: 40px;
+            }
+        }
+
+        .chapter-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #2D3748;
+            margin-left: 1.25rem;
+            flex: 1;
+
+            @media (max-width: 576px) {
+                font-size: 1rem;
+                margin-left: 1rem;
+            }
+        }
+
+        .arrow-gray {
+            width: 20px;
+            height: 20px;
+            margin-left: 1rem;
+            opacity: 0.5;
+        }
+
+        .lock-image-size {
+            width: 18px;
+            height: 18px;
+            margin-left: 1rem;
+            opacity: 0.4;
+        }
+    }
+}

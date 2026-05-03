@@ -1,0 +1,36 @@
+.option-wrapper {
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    .option-border {
+        border: 2px solid #E2E8F0;
+        border-radius: 16px;
+        padding: 1.25rem;
+        width: 100%;
+        transition: all 0.2s ease;
+        background: #FFFFFF;
+        cursor: pointer;
+
+        &:hover {
+            border-color: #6B52C8;
+            background: #F8FAFC;
+        }
+
+        &.selected {
+            border-color: #6B52C8;
+            background: rgba(107, 82, 200, 0.05);
+        }
+
+        @media (max-width: 768px) {
+            padding: 1rem;
+            border-radius: 12px;
+        }
+    }
+
+    .expand-icon {
+        width: 1.5rem;
+    }
+}
